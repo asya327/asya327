@@ -1,105 +1,113 @@
- <div align="center">
+ 
+<div align="center">
 
-# 👩‍💻 ASYA ABDELLATIF
+# Asya Abdellatif
 
 ### Étudiante en Réseaux et Systèmes Informatiques | ISET Bizerte
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Bienvenue+sur+mon+profil+GitHub+!;R%C3%A9seaux+%7C+Syst%C3%A8mes+%7C+Virtualisation;Toujours+en+cours+d'apprentissage" alt="Texte animé" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1200&color=A78BFA&center=true&vCenter=true&width=650&lines=Bienvenue+sur+mon+profil+GitHub+!;R%C3%A9seaux+%26+Administration+Syst%C3%A8mes;Virtualisation+%26+Automatisation;Cybers%C3%A9curit%C3%A9+%26+Supervision" alt="Présentation animée" />
 
-[![GitHub](https://img.shields.io/badge/GitHub-asya327-181717?style=for-the-badge&logo=github)](https://github.com/asya327)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Asya_Abdellatif-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/asya-abdellatif/)
+<br/>
+
+<a href="https://github.com/asya327">
+  <img src="https://img.shields.io/badge/GitHub-asya327-8B5CF6?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+<a href="https://www.linkedin.com/in/asya-abdellatif/">
+  <img src="https://img.shields.io/badge/LinkedIn-Asya_Abdellatif-8B5CF6?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
 
 </div>
 
 ---
 
-## 🌟 À propos de moi
+## À propos
 
-🎓 Étudiante en **3ᵉ année Réseaux et Systèmes Informatiques (RSI)** à l'ISET Bizerte.
+Étudiante en **3ᵉ année de Réseaux et Systèmes Informatiques (RSI)** à l'ISET Bizerte, je m'intéresse particulièrement à l'administration des systèmes et réseaux, à la virtualisation et à la cybersécurité.
 
-Je suis une personne curieuse, sérieuse et motivée, qui aime apprendre, découvrir de nouvelles technologies et relever des défis. Je m'intéresse particulièrement à l'administration des systèmes et réseaux, à la cybersécurité et à la virtualisation.
+J'aime comprendre le fonctionnement des infrastructures informatiques, explorer de nouvelles technologies et mettre mes connaissances en pratique à travers des projets concrets.
 
-💡 J'aime comprendre le fonctionnement des infrastructures informatiques, résoudre des problèmes et mettre mes connaissances en pratique à travers différents projets.
+Je cherche continuellement à développer mes compétences, notamment dans l'administration Linux, l'automatisation et la supervision des infrastructures.
 
-## 🎯 Centres d'intérêt
+## Domaines d'intérêt
 
-- 🖧 Administration systèmes et réseaux
-- 🔐 Cybersécurité
-- 💻 Virtualisation
-- ⚙️ Automatisation et supervision
-- 🌐 Technologies et infrastructures informatiques
+- Administration des systèmes et réseaux
+- Virtualisation et infrastructures informatiques
+- Cybersécurité et sécurité des réseaux
+- Automatisation et gestion de configuration
+- Supervision et monitoring
 
-## 🛠️ Compétences techniques
+## Compétences techniques
 
 **Réseaux**
 
-![Cisco](https://img.shields.io/badge/Cisco-049FD9?style=flat-square&logo=cisco&logoColor=white)
-![TCP/IP](https://img.shields.io/badge/TCP%2FIP-Networking-blue?style=flat-square)
-![DNS](https://img.shields.io/badge/DNS-Services-informational?style=flat-square)
-![DHCP](https://img.shields.io/badge/DHCP-Services-informational?style=flat-square)
+![Cisco](https://img.shields.io/badge/Cisco-8B5CF6?style=flat-square&logo=cisco&logoColor=white)
+![TCP/IP](https://img.shields.io/badge/TCP%2FIP-8B5CF6?style=flat-square)
+![DNS](https://img.shields.io/badge/DNS-8B5CF6?style=flat-square)
+![DHCP](https://img.shields.io/badge/DHCP-8B5CF6?style=flat-square)
 
 **Systèmes et virtualisation**
 
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Windows](https://img.shields.io/badge/Windows-0078D6?style=flat-square&logo=windows&logoColor=white)
-![VirtualBox](https://img.shields.io/badge/VirtualBox-183A61?style=flat-square&logo=virtualbox&logoColor=white)
-![VMware](https://img.shields.io/badge/VMware-607078?style=flat-square&logo=vmware&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-8B5CF6?style=flat-square&logo=linux&logoColor=white)
+![Windows](https://img.shields.io/badge/Windows-8B5CF6?style=flat-square&logo=windows&logoColor=white)
+![VirtualBox](https://img.shields.io/badge/VirtualBox-8B5CF6?style=flat-square&logo=virtualbox&logoColor=white)
+![VMware](https://img.shields.io/badge/VMware-8B5CF6?style=flat-square&logo=vmware&logoColor=white)
 
 **Automatisation et supervision**
 
-![Ansible](https://img.shields.io/badge/Ansible-EE0000?style=flat-square&logo=ansible&logoColor=white)
-![Zabbix](https://img.shields.io/badge/Zabbix-DC382D?style=flat-square&logo=zabbix&logoColor=white)
+![Ansible](https://img.shields.io/badge/Ansible-8B5CF6?style=flat-square&logo=ansible&logoColor=white)
+![Zabbix](https://img.shields.io/badge/Zabbix-8B5CF6?style=flat-square&logo=zabbix&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-8B5CF6?style=flat-square&logo=githubactions&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-8B5CF6?style=flat-square&logo=docker&logoColor=white)
 
-**Développement**
+**Développement et bases de données**
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Python](https://img.shields.io/badge/Python-8B5CF6?style=flat-square&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-8B5CF6?style=flat-square&logo=openjdk&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-8B5CF6?style=flat-square&logo=php&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-8B5CF6?style=flat-square&logo=javascript&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-8B5CF6?style=flat-square&logo=mysql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-8B5CF6?style=flat-square&logo=sqlite&logoColor=white)
 
-## 🚀 Projet réalisé
+## Projets
 
-### 🏭 Plateforme web de supervision des presses à injecter
+### 01. Plateforme de supervision des presses à injecter
 
-**Stage chez Techniplast Industrie**
+**Stage – Techniplast Industrie**
 
-Conception et développement d'une plateforme web permettant de superviser l'état des presses à injecter et de visualiser leurs informations.
+Développement d'une plateforme web permettant de suivre l'état des presses à injecter, de consulter leurs informations et de faciliter leur supervision.
 
-**Technologies utilisées :**
-- PHP
-- JavaScript
-- HTML / CSS
-- SQLite
-- Python
-- MQTT
+**Technologies :** PHP · JavaScript · Python · MQTT · SQLite · HTML/CSS
 
-## 🌍 Langues
+### 02. Infrastructure virtualisée et automatisation IT Helpdesk
+
+**Projet académique – ISET Bizerte**
+
+Mise en place d'une infrastructure virtualisée locale comprenant le déploiement automatisé d'une application web et la supervision centralisée de l'infrastructure.
+
+**Technologies :** VirtualBox · Vagrant · Ubuntu · Ansible · GitHub Actions · Zabbix · Spring Boot · MySQL
+
+## Certifications
+
+- Cisco CCNA 1 & 2
+- Cisco Cybersecurity Defense Analyst
+- AWS Academy Cloud Foundations
+
+## Langues
 
 | Langue | Niveau |
-|---|---|
-| 🇹🇳 Arabe | Langue maternelle |
-| 🇫🇷 Français | B1 |
-| 🇬🇧 Anglais | B1 |
-| 🇪🇸 Espagnol | A1 |
+|:---|:---|
+| Arabe | Langue maternelle |
+| Français | B1 |
+| Anglais | B1 |
+| Espagnol | A1 |
 
-## 📊 Mon activité GitHub
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=asya327&show_icons=true&theme=tokyonight&hide_border=true" height="165" alt="Statistiques GitHub"/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=asya327&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Langages utilisés"/>
-
-</div>
-
-## 📫 Me contacter
+## GitHub Analytics
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/asya327)
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=asya327&show_icons=true&theme=midnight-purple&hide_border=true&count_private=true" alt="Statistiques GitHub" />
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/asya-abdellatif/)
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=asya327&layout=compact&theme=midnight-purple&hide_border=true" alt="Langages les plus utilisés" />
 
 </div>
 
@@ -107,6 +115,6 @@ Conception et développement d'une plateforme web permettant de superviser l'ét
 
 <div align="center">
 
-✨ *Apprendre, expérimenter et progresser chaque jour.*
+**Apprendre, expérimenter et construire, un projet à la fois.**
 
 </div>
