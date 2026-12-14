@@ -15,6 +15,10 @@
 <img src="https://img.shields.io/badge/LinkedIn-CONNECT-00F5D4?style=for-the-badge&logo=linkedin&logoColor=black"/>
 </a>
 
+<br/>
+
+<sub>♡ Building things, breaking things, learning how they work ♡</sub>
+
 </div>
 
 ---
@@ -40,7 +44,7 @@ Je m'intéresse à ce qui se passe derrière les infrastructures informatiques :
 
 À travers mes projets académiques et mes expériences pratiques, je cherche à transformer mes connaissances théoriques en solutions concrètes, notamment autour de Linux, de la virtualisation, de l'automatisation et de la supervision.
 
-## `02 // TECHNICAL_ENVIRONMENT`
+## `02 // TECHNICAL_ENVIRONMENT`  ✿
 
 <table>
 <tr>
@@ -95,7 +99,7 @@ Je m'intéresse à ce qui se passe derrière les infrastructures informatiques :
 Development of a web platform for monitoring injection molding machines, displaying operating information and facilitating equipment supervision.
 
 <details>
-<summary><b>▸ EXPLORE TECHNICAL DETAILS</b></summary>
+<summary><b>▸ EXPLORE TECHNICAL DETAILS ✿</b></summary>
 
 **Technologies**
 
@@ -117,7 +121,7 @@ Development of a web platform for monitoring injection molding machines, display
 Design and implementation of a local virtualized infrastructure with automated deployment of a web application and centralized infrastructure monitoring.
 
 <details>
-<summary><b>▸ EXPLORE INFRASTRUCTURE ARCHITECTURE</b></summary>
+<summary><b>▸ EXPLORE INFRASTRUCTURE ARCHITECTURE ✿</b></summary>
 
 **Infrastructure**
 
@@ -155,7 +159,7 @@ Design and implementation of a local virtualized infrastructure with automated d
 - Cisco Cybersecurity Defense Analyst
 - AWS Academy Cloud Foundations
 
-## `05 // CURRENTLY_EXPLORING`
+## `05 // CURRENTLY_EXPLORING`  ✧
 
 ```text
 [+] Linux System Administration
@@ -191,7 +195,7 @@ Design and implementation of a local virtualized infrastructure with automated d
 
 ---
 
-## `08 // A_LITTLE_SIDE_QUEST`
+## `08 // A_LITTLE_SIDE_QUEST`  ♡
 
 <div align="center">
 
@@ -199,8 +203,11 @@ Design and implementation of a local virtualized infrastructure with automated d
 
 A tiny arcade game made with HTML, CSS and JavaScript.
 
+<br/>
+
 <img src="https://img.shields.io/badge/STATUS-READY_TO_PLAY-39FF88?style=flat-square&labelColor=101B2A"/>
-<img src="https://img.shields.io/badge/PLAYER-GHOST-00F5D4?style=flat-square&labelColor=101B2A"/>
+<img src="https://img.shields.io/badge/PLAYER-CUTE_GHOST-00F5D4?style=flat-square&labelColor=101B2A"/>
+<img src="https://img.shields.io/badge/COINS-COLLECT_THEM-FFD166?style=flat-square&labelColor=101B2A"/>
 
 <br/><br/>
 
@@ -208,17 +215,21 @@ A tiny arcade game made with HTML, CSS and JavaScript.
 <img src="https://img.shields.io/badge/%E2%96%B6_PLAY_THE_GHOST_GAME-00F5D4?style=for-the-badge&logo=ghost&logoColor=black"/>
 </a>
 
-<br/>
+<br/><br/>
 
 *Jump, dodge obstacles, collect coins and beat your best score!*
 
+<sub>Made with HTML, CSS & JavaScript • A little side project ♡</sub>
+
 <br/>
 
-<sub>A little break between all those terminals and configurations ♡</sub>
+<sub>A little break between all those terminals and configurations.</sub>
 
 </div>
 
-## `09 // ESTABLISH_CONNECTION`
+---
+
+## `09 // ESTABLISH_CONNECTION`  ♡
 
 <div align="center">
 
