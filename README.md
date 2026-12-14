@@ -1,5 +1,4 @@
-
-<div align="center">
+ <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=venom&height=180&text=ASYA%20ABDELLATIF&fontSize=45&fontColor=00F5D4&stroke=00F5D4&strokeWidth=1&color=0:050B12,100:101B2A" width="100%" />
 
@@ -20,7 +19,7 @@
 
 ---
 
-## `01 // SYSTEM_PROFILE`
+## `01 // SYSTEM_PROFILE`  ♡
 
 ```yaml
 user: Asya Abdellatif
@@ -87,7 +86,7 @@ Je m'intéresse à ce qui se passe derrière les infrastructures informatiques :
 </tr>
 </table>
 
-## `03 // PROJECT_DATABASE`
+## `03 // PROJECT_DATABASE`  ♡
 
 ### `PROJECT_01` — Industrial Monitoring Platform
 
@@ -190,7 +189,36 @@ Design and implementation of a local virtualized infrastructure with automated d
 | English | B1 |
 | Spanish | A1 |
 
-## `08 // ESTABLISH_CONNECTION`
+---
+
+## `08 // A_LITTLE_SIDE_QUEST`
+
+<div align="center">
+
+### ૮ ˶ᵔ ᵕ ᵔ˶ ა Meet my little ghost!
+
+A tiny arcade game made with HTML, CSS and JavaScript.
+
+<img src="https://img.shields.io/badge/STATUS-READY_TO_PLAY-39FF88?style=flat-square&labelColor=101B2A"/>
+<img src="https://img.shields.io/badge/PLAYER-GHOST-00F5D4?style=flat-square&labelColor=101B2A"/>
+
+<br/><br/>
+
+<a href="https://asya327.github.io/minigame/">
+<img src="https://img.shields.io/badge/%E2%96%B6_PLAY_THE_GHOST_GAME-00F5D4?style=for-the-badge&logo=ghost&logoColor=black"/>
+</a>
+
+<br/>
+
+*Jump, dodge obstacles, collect coins and beat your best score!*
+
+<br/>
+
+<sub>A little break between all those terminals and configurations ♡</sub>
+
+</div>
+
+## `09 // ESTABLISH_CONNECTION`
 
 <div align="center">
 
