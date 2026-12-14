@@ -1,175 +1,207 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&height=180&text=ASYA%20ABDELLATIF&fontSize=45&fontColor=00F5D4&stroke=00F5D4&strokeWidth=1&color=0:050B12,100:101B2A" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:080D16,50:102A36,100:080D16&height=5" width="100%"/>
 
-### NETWORKS • SYSTEMS • CYBERSECURITY
+<br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=3000&pause=900&color=39FF88&center=true&vCenter=true&width=650&lines=Network+%26+Systems+Administration;Virtualization+%26+Automation;Cybersecurity+%26+Monitoring;Always+learning.+Always+building." />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=27&duration=3500&pause=1000&color=00E5FF&center=true&vCenter=true&width=700&height=55&lines=ASYA+ABDELLATIF" />
 
-**Étudiante en Réseaux et Systèmes Informatiques | ISET Bizerte**
+<sub>NETWORK ENGINEERING · SYSTEM ADMINISTRATION · CYBERSECURITY</sub>
 
-[![Projects](https://img.shields.io/badge/EXPLORE_MY_PROJECTS-00F5D4?style=for-the-badge&logo=github&logoColor=black)](https://github.com/asya327?tab=repositories)
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-CONNECT-00F5D4?style=for-the-badge&logo=linkedin&logoColor=black)](https://www.linkedin.com/in/asya-abdellatif/)
+<br/><br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=15&duration=3000&pause=1000&color=8BE9FD&center=true&vCenter=true&width=600&lines=Exploring+the+world+behind+IT+infrastructure;Building%2C+automating+and+monitoring+systems;Learning+through+real-world+projects" />
+
+<br/>
+
+**Computer Networks & Systems Student — ISET Bizerte**
+
+<br/>
+
+<a href="https://github.com/asya327?tab=repositories">
+<img src="https://img.shields.io/badge/PROJECTS-Explore-00E5FF?style=for-the-badge&logo=github&logoColor=black"/>
+</a>
+<a href="https://www.linkedin.com/in/asya-abdellatif/">
+<img src="https://img.shields.io/badge/LINKEDIN-Connect-8BE9FD?style=for-the-badge&logo=linkedin&logoColor=black"/>
+</a>
+
+<br/><br/>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:080D16,100:142B38&height=2" width="85%"/>
 
 </div>
 
----
+## About me
 
-## 01 / SYSTEM PROFILE
+I'm a third-year **Computer Networks and Systems student at ISET Bizerte**, interested in the technologies that keep IT infrastructures running.
 
-```yaml
-name: Asya Abdellatif
-education: Réseaux et Systèmes Informatiques
-school: ISET Bizerte
+My main interests include system administration, network infrastructure, virtualization and cybersecurity.
 
-interests:
-  - Network Administration
-  - Linux Systems
-  - Cybersecurity
-  - Virtualization
-  - Infrastructure Automation
-
-currently_focusing_on: Infrastructure & DevOps
-```
-
-I am interested in understanding how IT infrastructures work, from network communication and system administration to security and monitoring.
-
-Through academic projects and practical experience, I enjoy turning technical concepts into working solutions, experimenting with technologies and continuously developing my skills.
+I enjoy exploring how different technologies work together, troubleshooting technical problems and building practical solutions through hands-on projects.
 
 ---
 
-## 02 / TECHNICAL ARSENAL
+## Technical environment
 
-**NETWORKING**
+<table>
+<tr>
+<td width="50%" valign="top">
 
-![Cisco](https://img.shields.io/badge/Cisco-00F5D4?style=flat-square&logo=cisco&logoColor=black)
-![TCP/IP](https://img.shields.io/badge/TCP%2FIP-00F5D4?style=flat-square)
-![DNS](https://img.shields.io/badge/DNS-00F5D4?style=flat-square)
-![DHCP](https://img.shields.io/badge/DHCP-00F5D4?style=flat-square)
+### Network & Security
 
-**SYSTEMS & VIRTUALIZATION**
+<img src="https://skillicons.dev/icons?i=cisco&theme=dark" height="35"/>
 
-![Linux](https://img.shields.io/badge/Linux-39FF88?style=flat-square&logo=linux&logoColor=black)
-![Windows](https://img.shields.io/badge/Windows-39FF88?style=flat-square&logo=windows&logoColor=black)
-![VirtualBox](https://img.shields.io/badge/VirtualBox-39FF88?style=flat-square&logo=virtualbox&logoColor=black)
-![VMware](https://img.shields.io/badge/VMware-39FF88?style=flat-square&logo=vmware&logoColor=black)
+![TCP/IP](https://img.shields.io/badge/TCP%2FIP-142B38?style=flat-square)
+![DNS](https://img.shields.io/badge/DNS-142B38?style=flat-square)
+![DHCP](https://img.shields.io/badge/DHCP-142B38?style=flat-square)
 
-**AUTOMATION & MONITORING**
+</td>
+<td width="50%" valign="top">
 
-![Ansible](https://img.shields.io/badge/Ansible-FF3864?style=flat-square&logo=ansible&logoColor=white)
-![Zabbix](https://img.shields.io/badge/Zabbix-FF3864?style=flat-square&logo=zabbix&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-FF3864?style=flat-square&logo=docker&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-FF3864?style=flat-square&logo=githubactions&logoColor=white)
+### Systems & Virtualization
 
-**DEVELOPMENT & DATABASES**
+<img src="https://skillicons.dev/icons?i=linux,windows,docker&theme=dark" height="35"/>
 
-![Python](https://img.shields.io/badge/Python-00F5D4?style=flat-square&logo=python&logoColor=black)
-![Java](https://img.shields.io/badge/Java-00F5D4?style=flat-square&logo=openjdk&logoColor=black)
-![PHP](https://img.shields.io/badge/PHP-00F5D4?style=flat-square&logo=php&logoColor=black)
-![JavaScript](https://img.shields.io/badge/JavaScript-00F5D4?style=flat-square&logo=javascript&logoColor=black)
-![MySQL](https://img.shields.io/badge/MySQL-00F5D4?style=flat-square&logo=mysql&logoColor=black)
-![SQLite](https://img.shields.io/badge/SQLite-00F5D4?style=flat-square&logo=sqlite&logoColor=black)
+![VirtualBox](https://img.shields.io/badge/VirtualBox-142B38?style=flat-square&logo=virtualbox)
+![VMware](https://img.shields.io/badge/VMware-142B38?style=flat-square&logo=vmware)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### Automation & Monitoring
+
+<img src="https://skillicons.dev/icons?i=ansible,githubactions&theme=dark" height="35"/>
+
+![Zabbix](https://img.shields.io/badge/Zabbix-142B38?style=flat-square&logo=zabbix)
+
+</td>
+<td width="50%" valign="top">
+
+### Development & Databases
+
+<img src="https://skillicons.dev/icons?i=python,java,php,js,mysql,sqlite&theme=dark" height="35"/>
+
+</td>
+</tr>
+</table>
 
 ---
 
-## 03 / PROJECT DATABASE
+## Selected projects
 
-### PROJECT_01 — Industrial Monitoring Platform
+<table>
+<tr>
+<td width="100%">
 
-**Techniplast Industrie | Internship**
+### 01 — Industrial Monitoring Platform
 
-Development of a web platform to monitor injection molding machines, display operating information and facilitate equipment supervision.
+<sub>TECHNIPLAST INDUSTRIE · INTERNSHIP</sub>
+
+Development of a web platform for monitoring injection molding machines, displaying operating information and facilitating equipment supervision.
+
+**Technology stack**
+
+`PHP` `Python` `JavaScript` `MQTT` `SQLite` `HTML/CSS`
 
 <details>
-<summary><b>▸ Technical details</b></summary>
+<summary>Technical overview</summary>
 
-**Technologies**
-
-- PHP
-- JavaScript
-- Python
-- MQTT
-- SQLite
-- HTML / CSS
-
-**Objective:** Connect industrial equipment to a centralized monitoring interface and facilitate access to machine information.
+The platform combines industrial communication, data handling and a web interface to provide centralized access to machine information.
 
 </details>
 
-### PROJECT_02 — IT Helpdesk Infrastructure
+</td>
+</tr>
+<tr>
+<td width="100%">
 
-**Academic Project | ISET Bizerte**
+### 02 — IT Helpdesk Infrastructure
 
-Design and implementation of a local virtualized infrastructure with automated deployment of a web application and centralized monitoring.
+<sub>ACADEMIC PROJECT · ISET BIZERTE</sub>
+
+Design and implementation of a local virtualized infrastructure with automated application deployment and centralized monitoring.
+
+**Technology stack**
+
+`VirtualBox` `Vagrant` `Ubuntu` `Ansible` `GitHub Actions` `Zabbix` `Spring Boot` `MySQL`
 
 <details>
-<summary><b>▸ Infrastructure architecture</b></summary>
+<summary>Explore the infrastructure</summary>
 
-**Technologies**
-
-- VirtualBox and Vagrant — Virtual machine provisioning
-- Ubuntu Server — Infrastructure services
-- Ansible — Configuration management
-- GitHub Actions — CI/CD automation
-- Zabbix — Infrastructure monitoring
-- Spring Boot and MySQL — Helpdesk application
-
-**Virtual machines**
-
-| Machine | Role |
+| Virtual machine | Main responsibility |
 |:---|:---|
 | vm-dns | DNS services |
 | vm-web | Helpdesk application |
 | vm-db | Database |
 | vm-monitor | Zabbix monitoring |
 
-**Objective:** Build a reproducible infrastructure, automate deployment and monitor system availability and performance.
+**Main components**
+
+- Virtual machine provisioning with Vagrant.
+- Configuration automation with Ansible.
+- CI/CD workflows using GitHub Actions.
+- Centralized monitoring with Zabbix.
+- Spring Boot application connected to MySQL.
 
 </details>
 
-[![Repositories](https://img.shields.io/badge/VIEW_ALL_PROJECTS-00F5D4?style=for-the-badge&logo=github&logoColor=black)](https://github.com/asya327?tab=repositories)
-
----
-
-## 04 / CERTIFICATIONS
-
-- Cisco CCNA 1 & 2
-- Cisco Cybersecurity Defense Analyst
-- AWS Academy Cloud Foundations
-
----
-
-## 05 / CURRENTLY EXPLORING
-
-```text
-[+] Linux System Administration
-[+] Network Infrastructure
-[+] Ansible Automation
-[+] Infrastructure Monitoring
-[+] Cloud & DevOps
-[+] Cybersecurity
-```
-
----
-
-## 06 / GITHUB ACTIVITY
+</td>
+</tr>
+</table>
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=asya327&show_icons=true&hide_border=true&bg_color=050B12&title_color=00F5D4&icon_color=39FF88&text_color=C9D1D9" />
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=asya327&layout=compact&hide_border=true&bg_color=050B12&title_color=00F5D4&text_color=C9D1D9" />
-
-<br/>
-
-<img width="75%" src="https://streak-stats.demolab.com?user=asya327&hide_border=true&background=050B12&ring=00F5D4&fire=FF3864&currStreakLabel=39FF88&sideLabels=C9D1D9&dates=7A8999" />
+<a href="https://github.com/asya327?tab=repositories">
+<img src="https://img.shields.io/badge/VIEW_ALL_REPOSITORIES-00E5FF?style=for-the-badge&logo=github&logoColor=black"/>
+</a>
 
 </div>
 
 ---
 
-## 07 / LANGUAGE MODULES
+## Certifications
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/CISCO-CCNA_1_%26_2-00E5FF?style=flat-square&logo=cisco&logoColor=black"/>
+<img src="https://img.shields.io/badge/CISCO-Cybersecurity_Defense_Analyst-00E5FF?style=flat-square&logo=cisco&logoColor=black"/>
+<img src="https://img.shields.io/badge/AWS-Academy_Cloud_Foundations-00E5FF?style=flat-square&logo=amazonaws&logoColor=black"/>
+
+</div>
+
+## Currently exploring
+
+<div align="center">
+
+![Linux](https://img.shields.io/badge/Linux_Administration-142B38?style=flat-square&logo=linux)
+![Ansible](https://img.shields.io/badge/Automation-142B38?style=flat-square&logo=ansible)
+![Cloud](https://img.shields.io/badge/Cloud_Infrastructure-142B38?style=flat-square&logo=icloud)
+![Security](https://img.shields.io/badge/Cybersecurity-142B38?style=flat-square&logo=kalilinux)
+
+</div>
+
+---
+
+## GitHub activity
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=asya327&show_icons=true&hide_border=true&bg_color=080D16&title_color=00E5FF&icon_color=00E5FF&text_color=C9D1D9"/>
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=asya327&layout=compact&hide_border=true&bg_color=080D16&title_color=00E5FF&text_color=C9D1D9"/>
+
+<br/><br/>
+
+<img width="70%" src="https://streak-stats.demolab.com?user=asya327&hide_border=true&background=080D16&ring=00E5FF&fire=00E5FF&currStreakLabel=00E5FF&sideLabels=C9D1D9&dates=7A8999"/>
+
+</div>
+
+---
+
+## Languages
 
 | Language | Level |
 |:---|:---|
@@ -180,24 +212,23 @@ Design and implementation of a local virtualized infrastructure with automated d
 
 ---
 
-## 08 / ESTABLISH CONNECTION
-
 <div align="center">
 
-<a href="https://github.com/asya327?tab=repositories">
-<img src="https://img.shields.io/badge/EXPLORE_PROJECTS-00F5D4?style=for-the-badge&logo=github&logoColor=black" />
-</a>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:080D16,50:102A36,100:080D16&height=3" width="100%"/>
 
+<br/>
+
+<a href="https://github.com/asya327?tab=repositories">
+<img src="https://img.shields.io/badge/EXPLORE_MY_WORK-00E5FF?style=for-the-badge&logo=github&logoColor=black"/>
+</a>
 <a href="https://www.linkedin.com/in/asya-abdellatif/">
-<img src="https://img.shields.io/badge/LINKEDIN-39FF88?style=for-the-badge&logo=linkedin&logoColor=black" />
+<img src="https://img.shields.io/badge/CONNECT_WITH_ME-8BE9FD?style=for-the-badge&logo=linkedin&logoColor=black"/>
 </a>
 
 <br/><br/>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:050B12,50:10232E,100:050B12&height=8&section=footer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:102A36,100:080D16&height=110&section=footer&reversal=true" width="100%"/>
 
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=rounded&color=0:07131D,100:102B38&height=100&section=footer&text=END_OF_TRANSMISSION&fontSize=20&fontColor=00F5D4" width="90%" />
+<sub>◈ SYSTEM ONLINE · KEEP EXPLORING · KEEP BUILDING ◈</sub>
 
 </div>
