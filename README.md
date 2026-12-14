@@ -132,42 +132,10 @@ The objective was to build a local virtualized infrastructure capable of hosting
 
 </details>
 
-<details>
-<summary><b>03 · A tiny game, just for fun</b> &nbsp; <code>Personal side project</code></summary>
-
-<br/>
-
-Not every project needs to be about servers and networks.
-
-I also created a little Ghost Runner game using HTML, CSS and JavaScript.
-
-- A cute ghost as the main character.
-- Obstacles to dodge.
-- Coins to collect.
-- A sky that changes color as the score increases.
-
-<div align="center">
-
-### ૮ ˶ᵔ ᵕ ᵔ˶ ა
-
-**Ready for a little break?**
-
-<a href="https://asya327.github.io/minigame/">
-<img src="https://img.shields.io/badge/PLAY_WITH_MY_GHOST-C084FC?style=for-the-badge&logo=ghost&logoColor=black"/>
-</a>
-
-<br/>
-
-<sub>Jump • Dodge • Collect • Repeat</sub>
-
-</div>
-
-</details>
-
 <div align="center">
 
 <a href="https://github.com/asya327?tab=repositories">
-<img src="https://img.shields.io/badge/AND_THERE_IS_MORE_TO_EXPLORE-29213A?style=for-the-badge&logo=github&logoColor=C084FC"/>
+<img src="https://img.shields.io/badge/EXPLORE_MORE_PROJECTS-29213A?style=for-the-badge&logo=github&logoColor=C084FC"/>
 </a>
 
 </div>
@@ -189,9 +157,9 @@ I also created a little Ghost Runner game using HTML, CSS and JavaScript.
 Things I'm currently exploring and would like to get better at:
 
 ```text
-[learning]  Linux system administration
-[exploring] Network infrastructure & security
-[building]  Ansible automation
+[learning]   Linux system administration
+[exploring]  Network infrastructure & security
+[building]   Ansible automation
 [monitoring] Zabbix & infrastructure observability
 [discovering] Cloud & DevOps
 [practicing] Cybersecurity
@@ -237,10 +205,30 @@ Things I'm currently exploring and would like to get better at:
 <img src="https://img.shields.io/badge/FIND_ME_ON_GITHUB-29213A?style=for-the-badge&logo=github&logoColor=D8B4FE"/>
 </a>
 
+</div>
+
+---
+
+<div align="center">
+
+### `one_last_thing...`
+
+<sub>You made it all the way down here. There's something waiting for you.</sub>
+
 <br/><br/>
 
-<sub>Thanks for scrolling this far. You deserve a coin from the ghost game. ♡</sub>
+<a href="https://asya327.github.io/minigame/" title="A little surprise">
+<img src="https://img.shields.io/badge/%3F%3F%3F-CLICK_TO_DISCOVER-FFFFFF?style=for-the-badge&labelColor=9B5DE5"/>
+</a>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:050B12,50:29213A,100:050B12&height=12&section=footer" width="100%"/>
+<br/><br/>
 
-</div>
+<sub>૮ ˶ᵔ ᵕ ᵔ˶ ა</sub>
+
+<br/>
+
+<sub>Some secrets are better discovered than explained. ♡</sub>
+
+<br/><br/>
+
+<img src="https://caps
