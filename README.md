@@ -1,15 +1,28 @@
  <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&height=190&text=ASYA%20ABDELLATIF&fontSize=46&fontColor=C084FC&stroke=C084FC&strokeWidth=1&color=0:050B12,100:172536" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=venom&height=200&text=ASYA%20ABDELLATIF&fontSize=46&fontColor=C084FC&stroke=C084FC&strokeWidth=1&color=0:050711,45:111326,100:211A38&animation=fadeIn" width="100%"/>
+
+<br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=14&duration=2800&pause=800&color=D8B4FE&center=true&vCenter=true&width=650&lines=Curious+about+how+things+work...;Building+and+experimenting+with+infrastructure;Learning+one+command+at+a+time;Sometimes+debugging.+Sometimes+creating+ghosts" />
+
+<br/>
 
 ### `networking • linux • cybersecurity`
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=15&duration=2800&pause=800&color=D8B4FE&center=true&vCenter=true&width=650&lines=Curious+about+how+things+work...;Building+and+experimenting+with+infrastructure;Learning+one+command+at+a+time;Sometimes+debugging.+Sometimes+creating+ghosts." />
-
 **Étudiante en Réseaux et Systèmes Informatiques — ISET Bizerte**
 
-[![GitHub](https://img.shields.io/badge/MY_PROJECTS-C084FC?style=flat-square&logo=github&logoColor=black)](https://github.com/asya327?tab=repositories)
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-C084FC?style=flat-square&logo=linkedin&logoColor=black)](https://www.linkedin.com/in/asya-abdellatif/)
+<br/>
+
+<a href="https://github.com/asya327?tab=repositories">
+<img src="https://img.shields.io/badge/MY_PROJECTS-211A35?style=for-the-badge&logo=github&logoColor=C084FC"/>
+</a>
+&nbsp;
+<a href="https://www.linkedin.com/in/asya-abdellatif/">
+<img src="https://img.shields.io/badge/LINKEDIN-211A35?style=for-the-badge&logo=linkedin&logoColor=C084FC"/>
+</a>
+
+<br/><br/>
 
 <sub>☁️ Learning, experimenting and occasionally wondering why nothing works.</sub>
 
@@ -39,9 +52,11 @@ I don't want to stop at knowing how a technology works. I want to experiment wit
 
 <img src="https://skillicons.dev/icons?i=cisco&theme=dark" height="38"/>
 
-![TCP/IP](https://img.shields.io/badge/TCP%2FIP-29213A?style=flat-square)
-![DNS](https://img.shields.io/badge/DNS-29213A?style=flat-square)
-![DHCP](https://img.shields.io/badge/DHCP-29213A?style=flat-square)
+<br/>
+
+<img src="https://img.shields.io/badge/TCP%2FIP-29213A?style=flat-square"/>
+<img src="https://img.shields.io/badge/DNS-29213A?style=flat-square"/>
+<img src="https://img.shields.io/badge/DHCP-29213A?style=flat-square"/>
 
 </td>
 <td width="50%" valign="top">
@@ -50,8 +65,10 @@ I don't want to stop at knowing how a technology works. I want to experiment wit
 
 <img src="https://skillicons.dev/icons?i=linux,windows,docker&theme=dark" height="38"/>
 
-![VirtualBox](https://img.shields.io/badge/VirtualBox-29213A?style=flat-square&logo=virtualbox)
-![VMware](https://img.shields.io/badge/VMware-29213A?style=flat-square&logo=vmware)
+<br/>
+
+<img src="https://img.shields.io/badge/VirtualBox-29213A?style=flat-square&logo=virtualbox"/>
+<img src="https://img.shields.io/badge/VMware-29213A?style=flat-square&logo=vmware"/>
 
 </td>
 </tr>
@@ -62,7 +79,9 @@ I don't want to stop at knowing how a technology works. I want to experiment wit
 
 <img src="https://skillicons.dev/icons?i=ansible,githubactions&theme=dark" height="38"/>
 
-![Zabbix](https://img.shields.io/badge/Zabbix-29213A?style=flat-square&logo=zabbix)
+<br/>
+
+<img src="https://img.shields.io/badge/Zabbix-29213A?style=flat-square&logo=zabbix"/>
 
 </td>
 <td width="50%" valign="top">
@@ -101,6 +120,8 @@ The idea was to collect machine information and make it accessible through a cen
 
 </details>
 
+<br/>
+
 <details>
 <summary><b>02 · IT Helpdesk Infrastructure</b> &nbsp; <code>Academic project</code></summary>
 
@@ -112,7 +133,23 @@ The objective was to build a local virtualized infrastructure capable of hosting
 
 **Infrastructure overview**
 
-| Virtual machine | Responsibility |
+```text
+             LOCAL INFRASTRUCTURE
+                      |
+       +--------------+--------------+
+       |              |              |
+    vm-dns          vm-web          vm-db
+    DNS             APP             MySQL
+       |              |              |
+       +--------------+--------------+
+                      |
+                  vm-monitor
+                   ZABBIX
+```
+
+**Virtual machines**
+
+| Machine | Responsibility |
 |:---|:---|
 | `vm-dns` | DNS services |
 | `vm-web` | Helpdesk application |
@@ -132,6 +169,8 @@ The objective was to build a local virtualized infrastructure capable of hosting
 
 </details>
 
+<br/>
+
 <div align="center">
 
 <a href="https://github.com/asya327?tab=repositories">
@@ -144,11 +183,33 @@ The objective was to build a local virtualized infrastructure capable of hosting
 
 ## `$ cat certifications.txt`
 
-- Cisco CCNA 1 — Introduction to Networks
-- Cisco CCNA 2 — Switching, Routing, and Wireless Essentials
-- Cisco CCNA 3 — Enterprise Networking, Security, and Automation
-- Cisco Cybersecurity Defense Analyst
-- AWS Academy Cloud Foundations
+<table>
+<tr>
+<td><code>01</code></td>
+<td>**Cisco CCNA 1**</td>
+<td>Introduction to Networks</td>
+</tr>
+<tr>
+<td><code>02</code></td>
+<td>**Cisco CCNA 2**</td>
+<td>Switching, Routing, and Wireless Essentials</td>
+</tr>
+<tr>
+<td><code>03</code></td>
+<td>**Cisco CCNA 3**</td>
+<td>Enterprise Networking, Security, and Automation</td>
+</tr>
+<tr>
+<td><code>04</code></td>
+<td>**Cisco Cybersecurity Defense Analyst**</td>
+<td>Cybersecurity</td>
+</tr>
+<tr>
+<td><code>05</code></td>
+<td>**AWS Academy Cloud Foundations**</td>
+<td>Cloud Computing</td>
+</tr>
+</table>
 
 ---
 
@@ -157,12 +218,12 @@ The objective was to build a local virtualized infrastructure capable of hosting
 Things I'm currently exploring and would like to get better at:
 
 ```text
-[learning]   Linux system administration
-[exploring]  Network infrastructure & security
-[building]   Ansible automation
-[monitoring] Zabbix & infrastructure observability
+[learning]    Linux system administration
+[exploring]   Network infrastructure & security
+[building]    Ansible automation
+[monitoring]  Zabbix & infrastructure observability
 [discovering] Cloud & DevOps
-[practicing] Cybersecurity
+[practicing]  Cybersecurity
 ```
 
 ---
@@ -171,13 +232,13 @@ Things I'm currently exploring and would like to get better at:
 
 <div align="center">
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=asya327&show_icons=true&hide_border=true&bg_color=050B12&title_color=C084FC&icon_color=D8B4FE&text_color=C9D1D9"/>
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=asya327&show_icons=true&hide_border=true&bg_color=050711&title_color=C084FC&icon_color=D8B4FE&text_color=C9D1D9"/>
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=asya327&layout=compact&hide_border=true&bg_color=050B12&title_color=C084FC&text_color=C9D1D9"/>
+<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=asya327&layout=compact&hide_border=true&bg_color=050711&title_color=C084FC&text_color=C9D1D9"/>
 
 <br/>
 
-<img width="75%" src="https://streak-stats.demolab.com?user=asya327&hide_border=true&background=050B12&ring=C084FC&fire=FF3864&currStreakLabel=D8B4FE&sideLabels=C9D1D9&dates=7A8999"/>
+<img width="75%" src="https://streak-stats.demolab.com?user=asya327&hide_border=true&background=050711&ring=C084FC&fire=FF3864&currStreakLabel=D8B4FE&sideLabels=C9D1D9&dates=7A8999"/>
 
 </div>
 
@@ -198,9 +259,12 @@ Things I'm currently exploring and would like to get better at:
 
 ### Have a project in mind or just want to connect?
 
+<br/>
+
 <a href="https://www.linkedin.com/in/asya-abdellatif/">
 <img src="https://img.shields.io/badge/LET'S_CONNECT-C084FC?style=for-the-badge&logo=linkedin&logoColor=black"/>
 </a>
+&nbsp;
 <a href="https://github.com/asya327">
 <img src="https://img.shields.io/badge/FIND_ME_ON_GITHUB-29213A?style=for-the-badge&logo=github&logoColor=D8B4FE"/>
 </a>
@@ -231,7 +295,6 @@ Things I'm currently exploring and would like to get better at:
 
 <br/><br/>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:050B12,50:29213A,100:050B12&height=12&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:050711,50:29213A,100:050711&height=12&section=footer" width="100%"/>
 
 </div>
-
