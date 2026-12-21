@@ -44,58 +44,45 @@ I don't want to stop at knowing how a technology works. I want to dive in it ,ex
 ---
 
 ## `$ ls ~/toolbox`
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-<strong>01 · Networks &amp; Security</strong>
-
-<img src="https://skillicons.dev/icons?i=cisco&theme=dark" height="38"/>
-
-<br/>
-
-<img src="https://img.shields.io/badge/TCP%2FIP-29213A?style=flat-square"/>
-<img src="https://img.shields.io/badge/DNS-29213A?style=flat-square"/>
-<img src="https://img.shields.io/badge/DHCP-29213A?style=flat-square"/>
-<img src="https://img.shields.io/badge/OSPF-29213A?style=flat-square"/>
-<img src="https://img.shields.io/badge/HTTP%2FHTTPS-29213A?style=flat-square"/>
-<img src="https://img.shields.io/badge/SSH-29213A?style=flat-square"/>
-
-</td>
-<td width="50%" valign="top">
-
-<strong>02 · Systems &amp; Virtualization</strong>
-
-<img src="https://skillicons.dev/icons?i=linux,windows,docker&theme=dark" height="38"/>
-
-<br/>
-
-<img src="https://img.shields.io/badge/VirtualBox-29213A?style=flat-square&logo=virtualbox"/>
-<img src="https://img.shields.io/badge/Vagrant-29213A?style=flat-square&logo=vagrant"/>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-<strong>03 · Automation &amp; Monitoring</strong>
-
-<img src="https://skillicons.dev/icons?i=ansible,githubactions&theme=dark" height="38"/>
-
-<br/>
-
-<img src="https://img.shields.io/badge/Zabbix-29213A?style=flat-square&logo=zabbix"/>
-<img src="https://img.shields.io/badge/AWS_Cloud-29213A?style=flat-square&logo=amazonaws&logoColor=FF9900"/>
-
-</td>
-<td width="50%" valign="top">
-
-<strong>04 · Development &amp; Databases</strong>
-
-<img src="https://skillicons.dev/icons?i=python,java,php,js,mysql,sqlite&theme=dark" height="38"/>
-
-</td>
-</tr>
+<table align="center">
+  <tr>
+    <td align="center" width="50%">
+      <strong>🌐 NETWORKS & SECURITY</strong><br><br>
+      <img src="https://img.shields.io/badge/Cisco-29213A?style=flat-square&logo=cisco&logoColor=C084FC"/>
+      <img src="https://img.shields.io/badge/TCP%2FIP-29213A?style=flat-square"/>
+      <img src="https://img.shields.io/badge/DNS-29213A?style=flat-square"/>
+      <img src="https://img.shields.io/badge/DHCP-29213A?style=flat-square"/>
+      <img src="https://img.shields.io/badge/OSPF-29213A?style=flat-square"/>
+      <img src="https://img.shields.io/badge/HTTP%2FHTTPS-29213A?style=flat-square"/>
+      <img src="https://img.shields.io/badge/SSH-29213A?style=flat-square"/>
+    </td>
+    <td align="center" width="50%">
+      <strong>💻 SYSTEMS & VIRTUALIZATION</strong><br><br>
+      <img src="https://img.shields.io/badge/Linux-29213A?style=flat-square&logo=linux&logoColor=C084FC"/>
+      <img src="https://img.shields.io/badge/Windows-29213A?style=flat-square&logo=windows&logoColor=C084FC"/>
+      <img src="https://img.shields.io/badge/Docker-29213A?style=flat-square&logo=docker&logoColor=C084FC"/>
+      <img src="https://img.shields.io/badge/VirtualBox-29213A?style=flat-square&logo=virtualbox&logoColor=C084FC"/>
+      <img src="https://img.shields.io/badge/Vagrant-29213A?style=flat-square&logo=vagrant&logoColor=C084FC"/>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <strong>⚙️ AUTOMATION & MONITORING</strong><br><br>
+      <img src="https://img.shields.io/badge/Ansible-29213A?style=flat-square&logo=ansible&logoColor=C084FC"/>
+      <img src="https://img.shields.io/badge/GitHub_Actions-29213A?style=flat-square&logo=githubactions&logoColor=C084FC"/>
+      <img src="https://img.shields.io/badge/Zabbix-29213A?style=flat-square&logo=zabbix&logoColor=C084FC"/>
+      <img src="https://img.shields.io/badge/AWS_Cloud-29213A?style=flat-square&logo=amazonwebservices&logoColor=C084FC"/>
+    </td>
+    <td align="center" width="50%">
+      <strong>⌨️ DEVELOPMENT & DATABASES</strong><br><br>
+      <img src="https://img.shields.io/badge/Python-29213A?style=flat-square&logo=python&logoColor=C084FC"/>
+      <img src="https://img.shields.io/badge/Java-29213A?style=flat-square&logo=openjdk&logoColor=C084FC"/>
+      <img src="https://img.shields.io/badge/PHP-29213A?style=flat-square&logo=php&logoColor=C084FC"/>
+      <img src="https://img.shields.io/badge/JavaScript-29213A?style=flat-square&logo=javascript&logoColor=C084FC"/>
+      <img src="https://img.shields.io/badge/MySQL-29213A?style=flat-square&logo=mysql&logoColor=C084FC"/>
+      <img src="https://img.shields.io/badge/SQLite-29213A?style=flat-square&logo=sqlite&logoColor=C084FC"/>
+    </td>
+  </tr>
 </table>
 
 ---
