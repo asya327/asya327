@@ -273,14 +273,24 @@ Things I'm currently exploring and would like to get better at:
 
 ## `$ languages --list`
 
-| Language | Level |
-|:---:|:---:|
-| 🇹🇳 | Native |
-| 🇫🇷 | B2 |
-| 🇬🇧 | C1 |
-| 🇪🇸 | A2 |
-
----
+<table>
+<tr>
+<td align="center"><img src="https://flagcdn.com/w40/tn.png" width="25" alt="Tunisia"/></td>
+<td>Native</td>
+</tr>
+<tr>
+<td align="center"><img src="https://flagcdn.com/w40/fr.png" width="25" alt="France"/></td>
+<td>B2</td>
+</tr>
+<tr>
+<td align="center"><img src="https://flagcdn.com/w40/gb.png" width="25" alt="United Kingdom"/></td>
+<td>C1</td>
+</tr>
+<tr>
+<td align="center"><img src="https://flagcdn.com/w40/es.png" width="25" alt="Spain"/></td>
+<td>A2</td>
+</tr>
+</table>
 
 <div align="center">
 
