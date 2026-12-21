@@ -189,14 +189,6 @@ The objective was to build a local virtualized infrastructure capable of hosting
 
 <br/>
 
-<div align="center">
-
-<a href="https://github.com/asya327?tab=repositories">
-<img src="https://img.shields.io/badge/EXPLORE_MORE_PROJECTS-29213A?style=for-the-badge&logo=github&logoColor=C084FC"/>
-</a>
-
-</div>
-
 ---
 
 ## `$ cat certifications.txt`
@@ -306,8 +298,8 @@ Things I'm currently exploring and would like to get better at:
 <img src="https://img.shields.io/badge/LET'S_CONNECT-C084FC?style=for-the-badge&logo=linkedin&logoColor=black"/>
 </a>
 &nbsp;
-<a href="https://github.com/asya327?tab=discussions">
-<img src="https://img.shields.io/badge/LET'S_TALK-29213A?style=for-the-badge&logo=github&logoColor=D8B4FE"/>
+<a href="mailto:asyaabdellatif2020@gmail.com">
+<img src="https://img.shields.io/badge/LET'S_TALK-29213A?style=for-the-badge&logo=gmail&logoColor=D8B4FE"/>
 </a>
 
 </div>
