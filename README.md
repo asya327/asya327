@@ -1,6 +1,6 @@
  <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&height=200&text=ASYA%20ABDELLATIF&fontSize=46&fontColor=C084FC&stroke=C084FC&strokeWidth=1&color=0:050711,45:111326,100:211A38&animation=fadeIn" width="100%"/>
+<img src="https://github-animatedbanner.vercel.app/api/banner?preset=rose&particles=embers&particleCount=30&speed=1.6942169179247117&text=Asya+Abdellatif&fontFamily=Open+Sans&fontSize=61&fontColor=%2334105c&animation=fadeIn&textAlign=center&textX=33&textY=42" width="100%" alt="Asya Abdellatif"/>
 
 <br/>
 
