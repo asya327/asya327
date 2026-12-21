@@ -2,9 +2,27 @@
 <div align="center">
 
 <table width="100%" bgcolor="#0B0B14">
-<tr><td>
+<tr>
+<td>
 
-<pre><font color="#C084FC">asya@github:~$ cat banner.txt</font></pre>
+<!-- TERMINAL TITLE BAR -->
+
+<table width="100%">
+<tr>
+<td>
+<sub><font color="#C084FC">●</font> <font color="#E9D5FF">●</font> <font color="#8B6B9E">●</font></sub>
+&nbsp;&nbsp;
+<font color="#C084FC"><b>asya@github</b></font>
+<font color="#8B8196"> — bash — 80×24</font>
+</td>
+</tr>
+</table>
+
+<hr/>
+
+<!-- BANNER -->
+
+<pre><font color="#C084FC">asya@github:~$</font> <font color="#E9D5FF">cat banner.txt</font></pre>
 
 <img src="https://github-animatedbanner.vercel.app/api/banner?preset=rose&particles=embers&particleCount=30&speed=1.6942169179247117&text=Asya+Abdellatif&fontFamily=Open+Sans&fontSize=61&fontColor=%2334105c&animation=fadeIn&textAlign=center&textX=33&textY=42" width="100%" alt="Asya Abdellatif"/>
 
@@ -12,11 +30,11 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=14&duration=3500&pause=1000&color=D8B4FE&center=true&vCenter=true&width=750&lines=Curious+about+how+things+work...;Building+and+automating+infrastructure;Exploring+Linux%2C+Networking+and+Cybersecurity;Learning+one+command+at+a+time;Sometimes+debugging.+Sometimes+creating+ghosts" />
 
-<br/>
+<br/><br/>
 
 <font color="#C084FC"><b>NETWORKING • LINUX • CYBERSECURITY</b></font>
 
-**A 3rd year student in Computer Networks and Systems — ISET Bizerte**
+<b>A 3rd year student in Computer Networks and Systems — ISET Bizerte</b>
 
 <br/>
 
@@ -32,45 +50,49 @@
 
 <sub>☁️ Learning, experimenting and occasionally wondering why nothing works.</sub>
 
-</td></tr>
-</table>
+<br/><br/>
 
-</div>
+<hr/>
 
-<br/>
+<!-- WHOAMI -->
 
-<table width="100%" bgcolor="#0B0B14">
-<tr><td>
+<pre><font color="#C084FC">asya@github:~$</font> <font color="#E9D5FF">whoami</font></pre>
 
-<pre><font color="#C084FC">asya@github:~$ whoami</font></pre>
-
+<p align="left">
 I'm Asya, an IT student interested in the world behind the screen.
+</p>
 
+<p align="left">
 I enjoy understanding how networks communicate, how Linux systems operate, and how different services come together to form a reliable infrastructure.
+</p>
 
-My interests are mainly around **system and network administration, virtualization, automation, cybersecurity and threat hunting**.
+<p align="left">
+My interests are mainly around <b>system and network administration, virtualization, automation, cybersecurity and threat hunting</b>.
+</p>
 
+<p align="left">
 I don't want to stop at knowing how a technology works. I want to dive in it, experiment with it, configure it, troubleshoot it and eventually build something useful with it.
-
-</td></tr>
-</table>
+</p>
 
 <br/>
 
-<table width="100%" bgcolor="#0B0B14">
-<tr><td>
+<hr/>
 
-<pre><font color="#C084FC">asya@github:~$ ls ~/toolbox</font></pre>
+<!-- TOOLBOX -->
+
+<pre><font color="#C084FC">asya@github:~$</font> <font color="#E9D5FF">ls ~/toolbox</font></pre>
 
 <table width="100%">
 <tr>
 <td width="50%" valign="top">
 
-**01 · Networks & Security**
+<font color="#C084FC"><b>[01] NETWORKS & SECURITY</b></font>
+
+<br/><br/>
 
 <img src="https://skillicons.dev/icons?i=cisco&theme=dark" height="38"/>
 
-<br/>
+<br/><br/>
 
 <img src="https://img.shields.io/badge/TCP%2FIP-29213A?style=flat-square"/>
 <img src="https://img.shields.io/badge/DNS-29213A?style=flat-square"/>
@@ -82,25 +104,30 @@ I don't want to stop at knowing how a technology works. I want to dive in it, ex
 </td>
 <td width="50%" valign="top">
 
-**02 · Systems & Virtualization**
+<font color="#C084FC"><b>[02] SYSTEMS & VIRTUALIZATION</b></font>
+
+<br/><br/>
 
 <img src="https://skillicons.dev/icons?i=linux,windows,docker&theme=dark" height="38"/>
 
-<br/>
+<br/><br/>
 
 <img src="https://img.shields.io/badge/VirtualBox-29213A?style=flat-square&logo=virtualbox"/>
 <img src="https://img.shields.io/badge/Vagrant-29213A?style=flat-square&logo=vagrant"/>
 
 </td>
 </tr>
+
 <tr>
 <td width="50%" valign="top">
 
-**03 · Automation & Monitoring**
+<font color="#C084FC"><b>[03] AUTOMATION & MONITORING</b></font>
+
+<br/><br/>
 
 <img src="https://skillicons.dev/icons?i=ansible,githubactions&theme=dark" height="38"/>
 
-<br/>
+<br/><br/>
 
 <img src="https://img.shields.io/badge/Zabbix-29213A?style=flat-square&logo=zabbix"/>
 <img src="https://img.shields.io/badge/AWS_Cloud-29213A?style=flat-square&logo=amazonaws&logoColor=FF9900"/>
@@ -108,7 +135,9 @@ I don't want to stop at knowing how a technology works. I want to dive in it, ex
 </td>
 <td width="50%" valign="top">
 
-**04 · Development & Databases**
+<font color="#C084FC"><b>[04] DEVELOPMENT & DATABASES</b></font>
+
+<br/><br/>
 
 <img src="https://skillicons.dev/icons?i=python,java,php,js,mysql,sqlite&theme=dark" height="38"/>
 
@@ -116,74 +145,85 @@ I don't want to stop at knowing how a technology works. I want to dive in it, ex
 </tr>
 </table>
 
-</td></tr>
-</table>
+<br/>
+
+<hr/>
+
+<!-- PROJECTS -->
+
+<pre><font color="#C084FC">asya@github:~$</font> <font color="#E9D5FF">cd ~/projects && ls -l</font></pre>
+
+<pre align="left"><font color="#D8B4FE">drwxr-xr-x</font>  01-industrial-monitoring
+<font color="#D8B4FE">drwxr-xr-x</font>  02-it-helpdesk-infrastructure</pre>
 
 <br/>
 
-<table width="100%" bgcolor="#0B0B14">
-<tr><td>
-
-<pre><font color="#C084FC">asya@github:~$ cd ~/projects && ls -l</font></pre>
-
-<font color="#D8B4FE">drwxr-xr-x</font> 01 · Industrial Monitoring Platform — Techniplast Industrie
-
-<font color="#D8B4FE">drwxr-xr-x</font> 02 · IT Helpdesk Infrastructure
-
-<br/>
+<pre><font color="#C084FC">asya@github:~/projects$</font> <font color="#E9D5FF">cat 01-industrial-monitoring/README.md</font></pre>
 
 <details>
 <summary><b>01 · Industrial Monitoring Platform — Techniplast Industrie</b> &nbsp; <code>Internship</code></summary>
 
 <br/>
 
-<pre><font color="#C084FC">asya@github:~/projects$ cat techniplast/README.md</font></pre>
-
+<p align="left">
 During my internship, I worked on a web platform designed to monitor industrial injection molding machines.
+</p>
 
+<p align="left">
 The idea was to collect machine information and make it accessible through a centralized interface.
+</p>
 
-**What I worked with:**
+<p align="left"><b>What I worked with:</b></p>
 
-- MQTT for communication between industrial equipment and the platform.
-- Python for data processing.
-- PHP, JavaScript, HTML and CSS for the web interface.
-- SQLite for data storage.
-- SMTP for email notifications.
+<ul align="left">
+<li>MQTT for communication between industrial equipment and the platform.</li>
+<li>Python for data processing.</li>
+<li>PHP, JavaScript, HTML and CSS for the web interface.</li>
+<li>SQLite for data storage.</li>
+<li>SMTP for email notifications.</li>
+</ul>
 
-**What I explored:**
+<p align="left"><b>What I explored:</b></p>
 
-- Simulating the connection between industrial equipment and a monitoring platform.
-- Processing and storing machine data.
-- Displaying machine information through a web interface.
-- Implementing email alerts and basic protection against brute-force attempts.
+<ul align="left">
+<li>Simulating the connection between industrial equipment and a monitoring platform.</li>
+<li>Processing and storing machine data.</li>
+<li>Displaying machine information through a web interface.</li>
+<li>Implementing email alerts and basic protection against brute-force attempts.</li>
+</ul>
 
 <br/>
 
-<pre><font color="#C084FC">asya@github:~/projects$ cat techniplast/repository.txt</font></pre>
+<pre><font color="#C084FC">asya@github:~/projects$</font> <font color="#E9D5FF">cat 01-industrial-monitoring/repository.txt</font></pre>
 
 <a href="https://github.com/asya327/Supervisor-techniplast">
 <img src="https://img.shields.io/badge/VIEW_PROJECT_ON_GITHUB-29213A?style=for-the-badge&logo=github&logoColor=C084FC"/>
 </a>
 
+<br/>
+
 </details>
 
 <br/>
+
+<pre><font color="#C084FC">asya@github:~/projects$</font> <font color="#E9D5FF">cat 02-it-helpdesk-infrastructure/README.md</font></pre>
 
 <details>
 <summary><b>02 · IT Helpdesk Infrastructure</b> &nbsp; <code>Academic project</code></summary>
 
 <br/>
 
-<pre><font color="#C084FC">asya@github:~/projects$ cat helpdesk/README.md</font></pre>
-
+<p align="left">
 This project brought together several technologies I wanted to explore in practice: virtualization, automation, deployment and monitoring.
+</p>
 
+<p align="left">
 The objective was to build a local virtualized infrastructure capable of hosting a Helpdesk application and monitoring its services.
+</p>
 
-**Infrastructure overview**
+<p align="left"><b>Infrastructure overview</b></p>
 
-<pre>
+<pre align="center">
              LOCAL INFRASTRUCTURE
                      |
        +--------------+--------------+
@@ -197,53 +237,75 @@ The objective was to build a local virtualized infrastructure capable of hosting
                     ZABBIX
 </pre>
 
-**Virtual machines**
+<p align="left"><b>Virtual machines</b></p>
 
-| Machine | Responsibility |
-|:---|:---|
-| `vm-dns` | Domain names resolution |
-| `vm-web` | Helpdesk application |
-| `vm-db` | Database |
-| `vm-monitor` | Centralized monitoring |
-
-**Technologies used**
-
-- VirtualBox & Vagrant — virtual machine provisioning.
-- Ubuntu Server — operating systems.
-- Ansible — configuration management.
-- GitHub Actions — CI/CD automation.
-- Zabbix — infrastructure monitoring.
-- Spring Boot & MySQL — Helpdesk application.
-
-**A few things I learned along the way:** provisioning machines, configuring services, managing SSH connections, automating deployments and troubleshooting infrastructure issues.
+<table width="100%">
+<tr>
+<th align="left">Machine</th>
+<th align="left">Responsibility</th>
+</tr>
+<tr>
+<td><code>vm-dns</code></td>
+<td>Domain names resolution</td>
+</tr>
+<tr>
+<td><code>vm-web</code></td>
+<td>Helpdesk application</td>
+</tr>
+<tr>
+<td><code>vm-db</code></td>
+<td>Database</td>
+</tr>
+<tr>
+<td><code>vm-monitor</code></td>
+<td>Centralized monitoring</td>
+</tr>
+</table>
 
 <br/>
 
-<pre><font color="#C084FC">asya@github:~/projects$ cat helpdesk/repository.txt</font></pre>
+<p align="left"><b>Technologies used</b></p>
+
+<ul align="left">
+<li>VirtualBox & Vagrant — virtual machine provisioning.</li>
+<li>Ubuntu Server — operating systems.</li>
+<li>Ansible — configuration management.</li>
+<li>GitHub Actions — CI/CD automation.</li>
+<li>Zabbix — infrastructure monitoring.</li>
+<li>Spring Boot & MySQL — Helpdesk application.</li>
+</ul>
+
+<p align="left">
+<b>A few things I learned along the way:</b> provisioning machines, configuring services, managing SSH connections, automating deployments and troubleshooting infrastructure issues.
+</p>
+
+<br/>
+
+<pre><font color="#C084FC">asya@github:~/projects$</font> <font color="#E9D5FF">cat 02-it-helpdesk-infrastructure/repository.txt</font></pre>
 
 <a href="https://github.com/asya327/It-help-desk-Pi">
 <img src="https://img.shields.io/badge/VIEW_PROJECT_ON_GITHUB-29213A?style=for-the-badge&logo=github&logoColor=C084FC"/>
 </a>
 
+<br/>
+
 </details>
 
 <br/>
 
-<pre><font color="#C084FC">asya@github:~/projects$ cd .. && ls</font></pre>
+<pre><font color="#C084FC">asya@github:~/projects$</font> <font color="#E9D5FF">cd .. && ls</font></pre>
 
 <a href="https://github.com/asya327?tab=repositories">
 <img src="https://img.shields.io/badge/VIEW_MORE_PROJECTS-211A35?style=for-the-badge&logo=github&logoColor=C084FC"/>
 </a>
 
-</td></tr>
-</table>
-
 <br/>
 
-<table width="100%" bgcolor="#0B0B14">
-<tr><td>
+<hr/>
 
-<pre><font color="#C084FC">asya@github:~$ cat certifications.txt</font></pre>
+<!-- CERTIFICATIONS -->
+
+<pre><font color="#C084FC">asya@github:~$</font> <font color="#E9D5FF">cat certifications.txt</font></pre>
 
 <div align="center">
 
@@ -286,50 +348,33 @@ The objective was to build a local virtualized infrastructure capable of hosting
 </tr>
 </table>
 
-</td></tr>
-</table>
-
 <br/>
 
-<table width="100%" bgcolor="#0B0B14">
-<tr><td>
+<hr/>
 
-<pre><font color="#C084FC">asya@github:~$ tail -f learning.log</font></pre>
+<!-- LEARNING LOG -->
 
-<pre>
-[learning]    Linux system administration
-[exploring]   Network infrastructure
-[building]    Ansible automation
-[securing]    OPNsense & Snort
-[monitoring]  Zabbix & Wazuh
-[discovering] Cloud & DevOps
-[practicing]  Threat hunting and investigations
+<pre><font color="#C084FC">asya@github:~$</font> <font color="#E9D5FF">tail -f learning.log</font></pre>
+
+<pre align="left">
+<font color="#8EBC9B">[learning]</font>    Linux system administration
+<font color="#8EBC9B">[exploring]</font>   Network infrastructure
+<font color="#8EBC9B">[building]</font>    Ansible automation
+<font color="#8EBC9B">[securing]</font>    OPNsense & Snort
+<font color="#8EBC9B">[monitoring]</font>  Zabbix & Wazuh
+<font color="#8EBC9B">[discovering]</font> Cloud & DevOps
+<font color="#8EBC9B">[practicing]</font>  Threat hunting and investigations
 </pre>
 
-</td></tr>
-</table>
-
 <br/>
 
-<table width="100%" bgcolor="#0B0B14">
-<tr><td>
+<hr/>
 
-<pre><font color="#C084FC">asya@github:~$ neofetch</font></pre>
+<!-- GITHUB STATS -->
+
+<pre><font color="#C084FC">asya@github:~$</font> <font color="#E9D5FF">github --stats</font></pre>
 
 <div align="center">
-
-<img width="35%" src="https://skillicons.dev/icons?i=linux&theme=dark"/>
-
-**ASYA ABDELLATIF**
-
-```text
-OS:          Computer Networks & Systems
-Host:        ISET Bizerte
-Interests:   Linux, Networking, Cybersecurity
-Focus:       Systems & Network Administration
-```
-
-<pre><font color="#C084FC">asya@github:~$ github --stats</font></pre>
 
 <img width="49%" src="https://github-readme-stats.vercel.app/api?username=asya327&show_icons=true&hide_border=true&bg_color=050711&title_color=C084FC&icon_color=D8B4FE&text_color=C9D1D9"/>
 
@@ -341,15 +386,13 @@ Focus:       Systems & Network Administration
 
 </div>
 
-</td></tr>
-</table>
-
 <br/>
 
-<table width="100%" bgcolor="#0B0B14">
-<tr><td>
+<hr/>
 
-<pre><font color="#C084FC">asya@github:~$ languages --list</font></pre>
+<!-- LANGUAGES -->
+
+<pre><font color="#C084FC">asya@github:~$</font> <font color="#E9D5FF">languages --list</font></pre>
 
 <table width="100%">
 <tr>
@@ -374,41 +417,39 @@ Focus:       Systems & Network Administration
 </tr>
 </table>
 
-</td></tr>
-</table>
-
 <br/>
 
-<table width="100%" bgcolor="#0B0B14">
-<tr><td>
+<hr/>
 
-<pre><font color="#C084FC">asya@github:~$ contact --open</font></pre>
+<!-- CONTACT -->
+
+<pre><font color="#C084FC">asya@github:~$</font> <font color="#E9D5FF">contact --open</font></pre>
 
 <div align="center">
 
-### Have a project in mind or just want to connect?
+<b>Have a project in mind or just want to connect?</b>
 
-<br/>
+<br/><br/>
 
 <a href="https://www.linkedin.com/in/asya-abdellatif/">
 <img src="https://img.shields.io/badge/LET'S_CONNECT-C084FC?style=for-the-badge&logo=linkedin&logoColor=black"/>
 </a>
+
 &nbsp;
+
 <a href="mailto:asyaabdellatif2020@gmail.com">
 <img src="https://img.shields.io/badge/LET'S_TALK-29213A?style=for-the-badge&logo=gmail&logoColor=D8B4FE"/>
 </a>
 
 </div>
 
-</td></tr>
-</table>
-
 <br/>
 
-<table width="100%" bgcolor="#0B0B14">
-<tr><td>
+<hr/>
 
-<pre><font color="#C084FC">asya@github:~$ ./one_last_thing.sh</font></pre>
+<!-- SECRET GAME -->
+
+<pre><font color="#C084FC">asya@github:~$</font> <font color="#E9D5FF">./one_last_thing.sh</font></pre>
 
 <div align="center">
 
@@ -430,10 +471,15 @@ Focus:       Systems & Network Administration
 
 <br/><br/>
 
+<pre><font color="#C084FC">asya@github:~$</font> <font color="#E9D5FF">_</font></pre>
+
 </div>
 
-</td></tr>
+</td>
+</tr>
 </table>
+
+</div>
 
 <div align="center">
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:050711,50:29213A,100:050711&height=12&section=footer" width="100%"/>
