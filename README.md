@@ -127,13 +127,14 @@ The idea was to collect machine information and make it accessible through a cen
 - Processing and storing machine data.
 - Displaying machine information through a web interface.
 - Implementing email alerts and basic protection against brute-force attempts.
-
-</details>
-
 <br/>
 <a href="https://github.com/asya327/Supervisor-techniplast">
 <img src="https://img.shields.io/badge/VIEW_PROJECT_ON_GITHUB-29213A?style=for-the-badge&logo=github&logoColor=C084FC"/>
 </a>
+</details>
+
+<br/>
+
 <details>
 <summary><b>02 · IT Helpdesk Infrastructure</b> &nbsp; <code>Academic project</code></summary>
 
