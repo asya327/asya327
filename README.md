@@ -212,31 +212,35 @@ The objective was to build a local virtualized infrastructure capable of hosting
 <table>
 <tr>
 <td><code>01</code></td>
-<td>**Cisco CCNA 1**</td>
+<td><a href="https://www.credly.com/badges/8e0ad8cd-30e9-463e-b52f-d4214b89a0f3/public_url"><b>Cisco CCNA 1</b></a></td>
 <td>Introduction to Networks</td>
 </tr>
 <tr>
 <td><code>02</code></td>
-<td>**Cisco CCNA 2**</td>
+<td><a href="https://www.credly.com/badges/6e9c6f35-f525-43e9-8396-80d0044baffd/public_url"><b>Cisco CCNA 2</b></a></td>
 <td>Switching, Routing, and Wireless Essentials</td>
 </tr>
 <tr>
 <td><code>03</code></td>
-<td>**Cisco CCNA 3**</td>
+<td><a href="https://www.credly.com/badges/43ba70a0-a336-4e02-9ebd-2ceb8c6963c5/public_url"><b>Cisco CCNA 3</b></a></td>
 <td>Enterprise Networking, Security, and Automation</td>
 </tr>
 <tr>
 <td><code>04</code></td>
-<td>**Cisco Cybersecurity Defense Analyst**</td>
+<td><a href="https://www.credly.com/badges/8b491f2b-395f-48ca-a4af-5419c342c332/public_url"><b>Cisco Cybersecurity Defense Analyst</b></a></td>
 <td>Cybersecurity</td>
 </tr>
 <tr>
 <td><code>05</code></td>
-<td>**AWS Academy Cloud Foundations**</td>
+<td><a href="https://www.credly.com/badges/e4f499f6-cf71-436e-8230-c5edce62bcb7/public_url"><b>AWS Academy Cloud Foundations</b></a></td>
 <td>Cloud Computing</td>
 </tr>
+<tr>
+<td><code>06</code></td>
+<td><a href="https://www.credly.com/badges/5c728084-380a-4c7d-8199-9915da4cf764/public_url"><b>Introduction to IoT</b></a></td>
+<td>Internet of Things</td>
+</tr>
 </table>
-
 ---
 
 ## `$ tail -f learning.log`
