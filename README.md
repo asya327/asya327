@@ -1,10 +1,11 @@
- <div align="center">
+```html
+<div align="center">
 
 <img src="https://github-animatedbanner.vercel.app/api/banner?preset=rose&particles=embers&particleCount=30&speed=1.6942169179247117&text=Asya+Abdellatif&fontFamily=Open+Sans&fontSize=61&fontColor=%2334105c&animation=fadeIn&textAlign=center&textX=33&textY=42" width="100%" alt="Asya Abdellatif"/>
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=14&duration=2800&pause=800&color=D8B4FE&center=true&vCenter=true&width=650&lines=Curious+about+how+things+work...;Building+and+experimenting+with+infrastructure;Learning+one+command+at+a+time;Sometimes+debugging.+Sometimes+creating+ghosts" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=14&duration=3500&pause=1000&color=D8B4FE&center=true&vCenter=true&width=750&lines=Curious+about+how+things+work...;Building+and+automating+infrastructure;Exploring+Linux%2C+Networking+and+Cybersecurity;Learning+one+command+at+a+time;Sometimes+debugging.+Sometimes+creating+ghosts" />
 
 <br/>
 
@@ -82,6 +83,7 @@ I don't want to stop at knowing how a technology works. I want to experiment wit
 <br/>
 
 <img src="https://img.shields.io/badge/Zabbix-29213A?style=flat-square&logo=zabbix"/>
+<img src="https://img.shields.io/badge/AWS_Cloud-29213A?style=flat-square&logo=amazonaws&logoColor=FF9900"/>
 
 </td>
 <td width="50%" valign="top">
@@ -111,12 +113,18 @@ The idea was to collect machine information and make it accessible through a cen
 
 **What I worked with:**
 
-- MQTT for communication.
+- MQTT for communication between industrial equipment and the platform.
 - Python for data processing.
 - PHP, JavaScript, HTML and CSS for the web interface.
 - SQLite for data storage.
+- SMTP for email notifications.
 
-**What I explored:** Connecting industrial equipment to a monitoring platform and making machine information easier to visualize.
+**What I explored:**
+
+- Connecting industrial equipment to a monitoring platform.
+- Processing and storing machine data.
+- Displaying machine information through a web interface.
+- Implementing email alerts and basic protection against brute-force attempts.
 
 </details>
 
@@ -167,6 +175,12 @@ The objective was to build a local virtualized infrastructure capable of hosting
 
 **A few things I learned along the way:** provisioning machines, configuring services, managing SSH connections, automating deployments and troubleshooting infrastructure issues.
 
+<br/>
+
+<a href="https://github.com/asya327/It-help-desk-Pi">
+<img src="https://img.shields.io/badge/VIEW_PROJECT_ON_GITHUB-29213A?style=for-the-badge&logo=github&logoColor=C084FC"/>
+</a>
+
 </details>
 
 <br/>
@@ -182,6 +196,14 @@ The objective was to build a local virtualized infrastructure capable of hosting
 ---
 
 ## `$ cat certifications.txt`
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/CISCO-29213A?style=for-the-badge&logo=cisco&logoColor=00BCEB"/>
+&nbsp;
+<img src="https://img.shields.io/badge/AWS-29213A?style=for-the-badge&logo=amazonaws&logoColor=FF9900"/>
+
+</div>
 
 <table>
 <tr>
@@ -221,7 +243,7 @@ Things I'm currently exploring and would like to get better at:
 [learning]    Linux system administration
 [exploring]   Network infrastructure & security
 [building]    Ansible automation
-[monitoring]  Zabbix & infrastructure observability
+[monitoring]  Zabbix & observability
 [discovering] Cloud & DevOps
 [practicing]  Cybersecurity
 ```
@@ -232,9 +254,9 @@ Things I'm currently exploring and would like to get better at:
 
 <div align="center">
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=asya327&show_icons=true&hide_border=true&bg_color=050711&title_color=C084FC&icon_color=D8B4FE&text_color=C9D1D9"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=asya327&show_icons=true&hide_border=true&bg_color=050711&title_color=C084FC&icon_color=D8B4FE&text_color=C9D1D9"/>
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=asya327&layout=compact&hide_border=true&bg_color=050711&title_color=C084FC&text_color=C9D1D9"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=asya327&layout=compact&hide_border=true&bg_color=050711&title_color=C084FC&text_color=C9D1D9"/>
 
 <br/>
 
@@ -298,3 +320,4 @@ Things I'm currently exploring and would like to get better at:
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:050711,50:29213A,100:050711&height=12&section=footer" width="100%"/>
 
 </div>
+```
