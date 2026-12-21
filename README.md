@@ -1,3 +1,4 @@
+
 <div align="center">
 
 <img src="https://github-animatedbanner.vercel.app/api/banner?preset=rose&particles=embers&particleCount=30&speed=1.6942169179247117&text=Asya+Abdellatif&fontFamily=Open+Sans&fontSize=61&fontColor=%2334105c&animation=fadeIn&textAlign=center&textX=33&textY=42" width="100%" alt="Asya Abdellatif"/>
@@ -8,21 +9,21 @@
 
 <br/>
 
-### `networking • linux • cybersecurity`
+### `~/asya327 $ whoami`
 
-**A 3rd year student in Computer Networks and Systems — ISET Bizerte**
+**Asya Abdellatif**
+
+`networking` • `linux` • `cybersecurity`
+
+**Third-year Computer Networks and Systems student — ISET Bizerte**
 
 <br/>
 
-<a href="https://github.com/asya327?tab=repositories">
-<img src="https://img.shields.io/badge/MY_PROJECTS-211A35?style=for-the-badge&logo=github&logoColor=C084FC"/>
-</a>
-&nbsp;
 <a href="https://www.linkedin.com/in/asya-abdellatif/">
-<img src="https://img.shields.io/badge/LINKEDIN-211A35?style=for-the-badge&logo=linkedin&logoColor=C084FC"/>
+<img src="https://img.shields.io/badge/LET'S_CONNECT-211A35?style=for-the-badge&logo=linkedin&logoColor=C084FC"/>
 </a>
 
-<br/>
+<br/><br/>
 
 <sub>☁️ Learning, experimenting and occasionally wondering why nothing works.</sub>
 
@@ -30,19 +31,25 @@
 
 ---
 
-## `$ whoami`
+## `$ pwd`
+
+```text
+/home/asya327
+```
+
+## `$ cat about.txt`
 
 I'm Asya, an IT student interested in the world behind the screen.
 
 I enjoy understanding how networks communicate, how Linux systems operate, and how different services come together to form a reliable infrastructure.
 
-My interests are mainly around **system and network administration, virtualization, automation , cybersecurity and threat hunting**.
+My main interests include **system and network administration, virtualization, automation, cybersecurity and threat hunting**.
 
-I don't want to stop at knowing how a technology works. I want to dive in it ,experiment with it, configure it, troubleshoot it and eventually build something useful with it.
+I don't want to stop at knowing how a technology works. I want to dive into it, experiment with it, configure it, troubleshoot it and eventually build something useful with it.
 
 ---
 
-## `$ ls ~/toolbox`
+## `$ ls -la ~/toolbox`
 
 <table>
 <tr>
@@ -72,6 +79,7 @@ I don't want to stop at knowing how a technology works. I want to dive in it ,ex
 
 <img src="https://img.shields.io/badge/VirtualBox-29213A?style=flat-square&logo=virtualbox"/>
 <img src="https://img.shields.io/badge/Vagrant-29213A?style=flat-square&logo=vagrant"/>
+
 </td>
 </tr>
 <tr>
@@ -99,45 +107,64 @@ I don't want to stop at knowing how a technology works. I want to dive in it ,ex
 
 ---
 
-## `$ cd ~/projects`
+## `$ cd ~/projects && ls`
 
 A few things I've had the chance to work on.
 
 <details>
-<summary><b>01 · Industrial Monitoring Platform — Techniplast Industrie</b> &nbsp; <code>Internship</code></summary>
+<summary><b>01 · Industrial Monitoring Platform</b> — <code>Techniplast Industrie</code></summary>
 
 <br/>
+
+```text
+Supervisor-techniplast/
+├── monitoring-platform/
+├── data-processing/
+├── database/
+└── notifications/
+```
 
 During my internship, I worked on a web platform designed to monitor industrial injection molding machines.
 
 The idea was to collect machine information and make it accessible through a centralized interface.
 
-**What I worked with:**
+**Technologies**
 
-- MQTT for communication between industrial equipment and the platform.
-- Python for data processing.
-- PHP, JavaScript, HTML and CSS for the web interface.
-- SQLite for data storage.
-- SMTP for email notifications.
+- MQTT — communication between industrial equipment and the platform.
+- Python — data processing.
+- PHP, JavaScript, HTML and CSS — web interface.
+- SQLite — data storage.
+- SMTP — email notifications.
 
-**What I explored:**
+**What I explored**
 
-- Simulating the connection between industrial equipments to a monitoring platform.
+- Simulating communication between industrial equipment and a monitoring platform.
 - Processing and storing machine data.
 - Displaying machine information through a web interface.
 - Implementing email alerts and basic protection against brute-force attempts.
-<br/>
+
 <a href="https://github.com/asya327/Supervisor-techniplast">
 <img src="https://img.shields.io/badge/VIEW_PROJECT_ON_GITHUB-29213A?style=for-the-badge&logo=github&logoColor=C084FC"/>
 </a>
+
 </details>
 
 <br/>
 
 <details>
-<summary><b>02 · IT Helpdesk Infrastructure</b> &nbsp; <code>Academic project</code></summary>
+<summary><b>02 · IT Helpdesk Infrastructure</b> — <code>Academic project</code></summary>
 
 <br/>
+
+```text
+It-help-desk-Pi/
+├── app/
+├── ansible/
+├── vagrant/
+├── .github/
+│   └── workflows/
+└── monitoring/
+```
 
 This project brought together several technologies I wanted to explore in practice: virtualization, automation, deployment and monitoring.
 
@@ -146,14 +173,14 @@ The objective was to build a local virtualized infrastructure capable of hosting
 **Infrastructure overview**
 
 ```text
-             LOCAL INFRASTRUCTURE
+              LOCAL INFRASTRUCTURE
                       |
-       +--------------+--------------+
-       |              |              |
-    vm-dns          vm-web          vm-db
-     DNS          HelpDesk App       MySQL
-       |              |              |
-       +--------------+--------------+
+        +-------------+-------------+
+        |             |             |
+      vm-dns        vm-web         vm-db
+       DNS        Helpdesk App     MySQL
+        |             |             |
+        +-------------+-------------+
                       |
                   vm-monitor
                     ZABBIX
@@ -163,7 +190,7 @@ The objective was to build a local virtualized infrastructure capable of hosting
 
 | Machine | Responsibility |
 |:---|:---|
-| `vm-dns` | Domain names resolution |
+| `vm-dns` | Domain name resolution |
 | `vm-web` | Helpdesk application |
 | `vm-db` | Database |
 | `vm-monitor` | Centralized monitoring |
@@ -177,9 +204,9 @@ The objective was to build a local virtualized infrastructure capable of hosting
 - Zabbix — infrastructure monitoring.
 - Spring Boot & MySQL — Helpdesk application.
 
-**A few things I learned along the way:** provisioning machines, configuring services, managing SSH connections, automating deployments and troubleshooting infrastructure issues.
+**What I learned**
 
-<br/>
+Provisioning machines, configuring services, managing SSH connections, automating deployments and troubleshooting infrastructure issues.
 
 <a href="https://github.com/asya327/It-help-desk-Pi">
 <img src="https://img.shields.io/badge/VIEW_PROJECT_ON_GITHUB-29213A?style=for-the-badge&logo=github&logoColor=C084FC"/>
@@ -188,6 +215,10 @@ The objective was to build a local virtualized infrastructure capable of hosting
 </details>
 
 <br/>
+
+<a href="https://github.com/asya327?tab=repositories">
+<img src="https://img.shields.io/badge/VIEW_MORE_PROJECTS-29213A?style=for-the-badge&logo=github&logoColor=D8B4FE"/>
+</a>
 
 ---
 
@@ -233,6 +264,7 @@ The objective was to build a local virtualized infrastructure capable of hosting
 <td>Internet of Things</td>
 </tr>
 </table>
+
 ---
 
 ## `$ tail -f learning.log`
@@ -240,22 +272,22 @@ The objective was to build a local virtualized infrastructure capable of hosting
 Things I'm currently exploring and would like to get better at:
 
 ```text
-[learning]    Linux system administration
-[exploring]   Network infrastructure
-[building]    Ansible automation
-[securing]   OPNsense & Snort
-[monitoring]  Zabbix & Wazuh 
-[discovering] Cloud & DevOps
-[practicing]  Threat hunting and investigations
+[learning]     Linux system administration
+[exploring]    Network infrastructure
+[building]     Ansible automation
+[securing]     OPNsense & Snort
+[monitoring]   Zabbix & Wazuh
+[discovering]  Cloud & DevOps
+[practicing]   Threat hunting and investigations
 ```
 
 ---
 
-## `$ git status`
+## `$ neofetch`
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=asya327&show_icons=true&hide_border=true&bg_color=050711&title_color=C084FC&icon_color=D8B4FE&text_color=C9D1D9&show_icons=true"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=asya327&show_icons=true&hide_rank=true&hide_border=true&bg_color=050711&title_color=C084FC&icon_color=D8B4FE&text_color=C9D1D9"/>
 
 <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=asya327&layout=compact&hide_border=true&bg_color=050711&title_color=C084FC&text_color=C9D1D9"/>
 
@@ -288,9 +320,13 @@ Things I'm currently exploring and would like to get better at:
 </tr>
 </table>
 
+---
+
 <div align="center">
 
-### Have a project in mind or just want to connect?
+### `$ contact --open`
+
+Have a project in mind or just want to connect?
 
 <br/>
 
@@ -308,7 +344,7 @@ Things I'm currently exploring and would like to get better at:
 
 <div align="center">
 
-### `one_last_thing...`
+### `$ exit`
 
 <sub>You made it all the way down here. There's something waiting for you.</sub>
 
