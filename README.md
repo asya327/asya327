@@ -55,8 +55,11 @@ I don't want to stop at knowing how a technology works. I want to experiment wit
 <br/>
 
 <img src="https://img.shields.io/badge/TCP%2FIP-29213A?style=flat-square"/>
+<img src="https://img.shields.io/badge/OSI-29213A?style=flat-square"/>
 <img src="https://img.shields.io/badge/DNS-29213A?style=flat-square"/>
 <img src="https://img.shields.io/badge/DHCP-29213A?style=flat-square"/>
+<img src="https://img.shields.io/badge/OSPF-29213A?style=flat-square"/>
+<img src="https://img.shields.io/badge/NAT-29213A?style=flat-square"/>
 
 </td>
 <td width="50%" valign="top">
@@ -120,7 +123,7 @@ The idea was to collect machine information and make it accessible through a cen
 
 **What I explored:**
 
-- Connecting industrial equipment to a monitoring platform.
+- Simulating the connection between industrial equipments to a monitoring platform.
 - Processing and storing machine data.
 - Displaying machine information through a web interface.
 - Implementing email alerts and basic protection against brute-force attempts.
@@ -128,7 +131,9 @@ The idea was to collect machine information and make it accessible through a cen
 </details>
 
 <br/>
-
+<a href="https://github.com/asya327/Supervisor-techniplast">
+<img src="https://img.shields.io/badge/VIEW_PROJECT_ON_GITHUB-29213A?style=for-the-badge&logo=github&logoColor=C084FC"/>
+</a>
 <details>
 <summary><b>02 · IT Helpdesk Infrastructure</b> &nbsp; <code>Academic project</code></summary>
 
@@ -146,19 +151,19 @@ The objective was to build a local virtualized infrastructure capable of hosting
        +--------------+--------------+
        |              |              |
     vm-dns          vm-web          vm-db
-    DNS             APP             MySQL
+     DNS          HelpDesk App       MySQL
        |              |              |
        +--------------+--------------+
                       |
                   vm-monitor
-                   ZABBIX
+                    ZABBIX
 ```
 
 **Virtual machines**
 
 | Machine | Responsibility |
 |:---|:---|
-| `vm-dns` | DNS services |
+| `vm-dns` | Domain names resolution |
 | `vm-web` | Helpdesk application |
 | `vm-db` | Database |
 | `vm-monitor` | Centralized monitoring |
@@ -242,7 +247,7 @@ Things I'm currently exploring and would like to get better at:
 [learning]    Linux system administration
 [exploring]   Network infrastructure & security
 [building]    Ansible automation
-[monitoring]  Zabbix & observability
+[monitoring]  Zabbix & Wazuh
 [discovering] Cloud & DevOps
 [practicing]  Cybersecurity
 ```
@@ -270,9 +275,9 @@ Things I'm currently exploring and would like to get better at:
 | Language | Level |
 |:---|:---|
 | Arabic | Native |
-| French | B1 |
-| English | B1 |
-| Spanish | A1 |
+| French | B2 |
+| English | C1 |
+| Spanish | A2 |
 
 ---
 
@@ -319,4 +324,3 @@ Things I'm currently exploring and would like to get better at:
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:050711,50:29213A,100:050711&height=12&section=footer" width="100%"/>
 
 </div>
-```
