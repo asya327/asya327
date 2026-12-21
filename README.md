@@ -10,7 +10,7 @@
 
 ### `networking • linux • cybersecurity`
 
-**Étudiante en Réseaux et Systèmes Informatiques — ISET Bizerte**
+**A 3rd year student in Computer Networks and Systems — ISET Bizerte**
 
 <br/>
 
@@ -22,7 +22,7 @@
 <img src="https://img.shields.io/badge/LINKEDIN-211A35?style=for-the-badge&logo=linkedin&logoColor=C084FC"/>
 </a>
 
-<br/><br/>
+<br/>
 
 <sub>☁️ Learning, experimenting and occasionally wondering why nothing works.</sub>
 
@@ -36,9 +36,9 @@ I'm Asya, an IT student interested in the world behind the screen.
 
 I enjoy understanding how networks communicate, how Linux systems operate, and how different services come together to form a reliable infrastructure.
 
-My interests are mainly around **system and network administration, virtualization, automation and cybersecurity**.
+My interests are mainly around **system and network administration, virtualization, automation , cybersecurity and threat hunting**.
 
-I don't want to stop at knowing how a technology works. I want to experiment with it, configure it, troubleshoot it and eventually build something useful with it.
+I don't want to stop at knowing how a technology works. I want to dive in it ,experiment with it, configure it, troubleshoot it and eventually build something useful with it.
 
 ---
 
@@ -55,11 +55,11 @@ I don't want to stop at knowing how a technology works. I want to experiment wit
 <br/>
 
 <img src="https://img.shields.io/badge/TCP%2FIP-29213A?style=flat-square"/>
-<img src="https://img.shields.io/badge/OSI-29213A?style=flat-square"/>
 <img src="https://img.shields.io/badge/DNS-29213A?style=flat-square"/>
 <img src="https://img.shields.io/badge/DHCP-29213A?style=flat-square"/>
 <img src="https://img.shields.io/badge/OSPF-29213A?style=flat-square"/>
-<img src="https://img.shields.io/badge/NAT-29213A?style=flat-square"/>
+<img src="https://img.shields.io/badge/HTTP%2FHTTPS-29213A?style=flat-square"/>
+<img src="https://img.shields.io/badge/SSH-29213A?style=flat-square"/>
 
 </td>
 <td width="50%" valign="top">
@@ -71,8 +71,7 @@ I don't want to stop at knowing how a technology works. I want to experiment wit
 <br/>
 
 <img src="https://img.shields.io/badge/VirtualBox-29213A?style=flat-square&logo=virtualbox"/>
-<img src="https://img.shields.io/badge/VMware-29213A?style=flat-square&logo=vmware"/>
-
+<img src="https://img.shields.io/badge/Vagrant-29213A?style=flat-square&logo=vagrant"/>
 </td>
 </tr>
 <tr>
@@ -246,11 +245,12 @@ Things I'm currently exploring and would like to get better at:
 
 ```text
 [learning]    Linux system administration
-[exploring]   Network infrastructure & security
+[exploring]   Network infrastructure
 [building]    Ansible automation
-[monitoring]  Zabbix & Wazuh
+[securing]   OPNsense & Snort
+[monitoring]  Zabbix & Wazuh 
 [discovering] Cloud & DevOps
-[practicing]  Cybersecurity
+[practicing]  Threat hunting and investigations
 ```
 
 ---
@@ -259,7 +259,7 @@ Things I'm currently exploring and would like to get better at:
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=asya327&show_icons=true&hide_border=true&bg_color=050711&title_color=C084FC&icon_color=D8B4FE&text_color=C9D1D9"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=asya327&show_icons=true&hide_border=true&bg_color=050711&title_color=C084FC&icon_color=D8B4FE&text_color=C9D1D9&show_icons=true"/>
 
 <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=asya327&layout=compact&hide_border=true&bg_color=050711&title_color=C084FC&text_color=C9D1D9"/>
 
@@ -274,11 +274,11 @@ Things I'm currently exploring and would like to get better at:
 ## `$ languages --list`
 
 | Language | Level |
-|:---|:---|
-| Arabic | Native |
-| French | B2 |
-| English | C1 |
-| Spanish | A2 |
+|:---:|:---:|
+| 🇹🇳 | Native |
+| 🇫🇷 | B2 |
+| 🇬🇧 | C1 |
+| 🇪🇸 | A2 |
 
 ---
 
@@ -292,8 +292,8 @@ Things I'm currently exploring and would like to get better at:
 <img src="https://img.shields.io/badge/LET'S_CONNECT-C084FC?style=for-the-badge&logo=linkedin&logoColor=black"/>
 </a>
 &nbsp;
-<a href="https://github.com/asya327">
-<img src="https://img.shields.io/badge/FIND_ME_ON_GITHUB-29213A?style=for-the-badge&logo=github&logoColor=D8B4FE"/>
+<a href="https://github.com/asya327?tab=discussions">
+<img src="https://img.shields.io/badge/LET'S_TALK-29213A?style=for-the-badge&logo=github&logoColor=D8B4FE"/>
 </a>
 
 </div>
