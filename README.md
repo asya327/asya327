@@ -4,11 +4,11 @@
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=14&duration=3500&pause=1000&color=D8B4FE&center=true&vCenter=true&width=750&lines=Curious+about+how+things+work...;Building+and+automating+infrastructure;Exploring+Linux%2C+Networking+and+Cybersecurity;Learning+one+command+at+a+time;Sometimes+debugging.+Sometimes+creating+ghosts" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=14&duration=3500&pause=1000&color=D8B4FE&center=true&vCenter=true&width=750&lines=Connecting+systems%2C+one+node+at+a+time;Exploring+networks+and+infrastructure;Learning+Linux%2C+automation+and+security;Sometimes+debugging.+Sometimes+creating+ghosts" />
 
 <br/>
 
-### `networking • linux • cybersecurity`
+### `NETWORKS • SYSTEMS • CYBERSECURITY`
 
 **Étudiante en Réseaux et Systèmes Informatiques — ISET Bizerte**
 
@@ -24,49 +24,90 @@
 
 <br/><br/>
 
-<sub>☁️ Learning, experimenting and occasionally wondering why nothing works.</sub>
+<sub>Building connections between technologies, systems and ideas.</sub>
 
 </div>
 
 ---
 
-## `$ whoami`
+## `01 / NETWORK_IDENTITY`
 
-I'm Asya, an IT student interested in the world behind the screen.
+```text
+       ASYA ABDELLATIF
+       ├── Networks
+       ├── Systems
+       ├── Virtualization
+       ├── Automation
+       └── Cybersecurity
 
-I enjoy understanding how networks communicate, how Linux systems operate, and how different services come together to form a reliable infrastructure.
+I'm an IT student interested in understanding what happens behind connected systems.
 
-My interests are mainly around **system and network administration, virtualization, automation and cybersecurity**.
+From network communication to Linux administration, virtualization and infrastructure monitoring, I enjoy exploring how different technologies work together.
 
-I don't want to stop at knowing how a technology works. I want to experiment with it, configure it, troubleshoot it and eventually build something useful with it.
+My goal is to turn theoretical knowledge into practical configurations, experiments and reliable solutions.
 
----
+02 / TECHNICAL_TOPOLOGY
 
-## `$ ls ~/toolbox`
+<div align="center">
+
+                       ┌─────────────────┐
+                       │   ASYA / IT     │
+                       │  NETWORKS & SYS │
+                       └────────┬────────┘
+                                │
+          ┌─────────────────────┼─────────────────────┐
+          │                     │                     │
+          ▼                     ▼                     ▼
+   ┌─────────────┐       ┌─────────────┐       ┌─────────────┐
+   │  NETWORKING │       │   SYSTEMS   │       │  SECURITY   │
+   │             │       │             │       │             │
+   │ Cisco       │       │ Linux       │       │ Cybersecurity│
+   │ TCP/IP      │       │ Windows     │       │ Networking  │
+   │ OSPF        │       │ Docker      │       │              │
+   │ DNS / DHCP  │       │ VirtualBox  │       │              │
+   └─────────────┘       └─────────────┘       └─────────────┘
+          │                     │                     │
+          └─────────────────────┼─────────────────────┘
+                                │
+                     ┌──────────┴──────────┐
+                     │                     │
+                     ▼                     ▼
+              ┌─────────────┐       ┌─────────────┐
+              │ AUTOMATION  │       │    CLOUD    │
+              │             │       │             │
+              │ Ansible     │       │ AWS         │
+              │ GitHub CI   │       │ Cloud basics│
+              │ Zabbix      │       │ DevOps      │
+              │ Wazuh       │       │             │
+              └─────────────┘       └─────────────┘
+
+</div>
+
+03 / INFRASTRUCTURE_NODES
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-**01 · Networks & Security**
+01 · NETWORKING
 
-<img src="https://skillicons.dev/icons?i=cisco&theme=dark" height="38"/>
+<img src="https://skillicons.dev/icons?i=cisco&theme=dark" height="36"/>
 
 <br/>
 
 <img src="https://img.shields.io/badge/TCP%2FIP-29213A?style=flat-square"/>
 <img src="https://img.shields.io/badge/OSI-29213A?style=flat-square"/>
+<img src="https://img.shields.io/badge/OSPF-29213A?style=flat-square"/>
 <img src="https://img.shields.io/badge/DNS-29213A?style=flat-square"/>
 <img src="https://img.shields.io/badge/DHCP-29213A?style=flat-square"/>
-<img src="https://img.shields.io/badge/OSPF-29213A?style=flat-square"/>
 <img src="https://img.shields.io/badge/NAT-29213A?style=flat-square"/>
 
 </td>
 <td width="50%" valign="top">
 
-**02 · Systems & Virtualization**
+02 · SYSTEMS
 
-<img src="https://skillicons.dev/icons?i=linux,windows,docker&theme=dark" height="38"/>
+<img src="https://skillicons.dev/icons?i=linux,windows,docker&theme=dark" height="36"/>
 
 <br/>
 
@@ -78,129 +119,140 @@ I don't want to stop at knowing how a technology works. I want to experiment wit
 <tr>
 <td width="50%" valign="top">
 
-**03 · Automation & Monitoring**
+03 · AUTOMATION & MONITORING
 
-<img src="https://skillicons.dev/icons?i=ansible,githubactions&theme=dark" height="38"/>
+<img src="https://skillicons.dev/icons?i=ansible,githubactions&theme=dark" height="36"/>
 
 <br/>
 
 <img src="https://img.shields.io/badge/Zabbix-29213A?style=flat-square&logo=zabbix"/>
+<img src="https://img.shields.io/badge/Wazuh-29213A?style=flat-square"/>
 <img src="https://img.shields.io/badge/AWS_Cloud-29213A?style=flat-square&logo=amazonaws&logoColor=FF9900"/>
 
 </td>
 <td width="50%" valign="top">
 
-**04 · Development & Databases**
+04 · DEVELOPMENT & DATABASES
 
-<img src="https://skillicons.dev/icons?i=python,java,php,js,mysql,sqlite&theme=dark" height="38"/>
+<img src="https://skillicons.dev/icons?i=python,java,php,js,mysql,sqlite&theme=dark" height="36"/>
 
 </td>
 </tr>
 </table>
 
----
+04 / CONNECTED_PROJECTS
 
-## `$ cd ~/projects`
-
-A few things I've had the chance to work on.
+NODE_01 — Industrial Monitoring Platform
 
 <details>
-<summary><b>01 · Industrial Monitoring Platform — Techniplast Industrie</b> &nbsp; <code>Internship</code></summary>
+<summary><b>Techniplast Industrie · Internship</b></summary>
 
 <br/>
 
-During my internship, I worked on a web platform designed to monitor industrial injection molding machines.
+A web platform designed to monitor industrial injection molding machines.
 
-The idea was to collect machine information and make it accessible through a centralized interface.
+Architecture / technologies
 
-**What I worked with:**
+Industrial Equipment
+        │
+       MQTT
+        │
+        ▼
+  Python Processing
+        │
+        ▼
+    SQLite DB
+        │
+        ▼
+   Web Interface
+        │
+        ▼
+  Email Notifications
 
-- MQTT for communication between industrial equipment and the platform.
-- Python for data processing.
-- PHP, JavaScript, HTML and CSS for the web interface.
-- SQLite for data storage.
-- SMTP for email notifications.
+MQTT communication.
 
-**What I explored:**
+Python data processing.
 
-- Simulating the connection between industrial equipments to a monitoring platform.
-- Processing and storing machine data.
-- Displaying machine information through a web interface.
-- Implementing email alerts and basic protection against brute-force attempts.
-<br/>
+PHP, JavaScript, HTML and CSS.
+
+SQLite storage.
+
+SMTP notifications.
+
+Basic brute-force protection.
+
 <a href="https://github.com/asya327/Supervisor-techniplast">
-<img src="https://img.shields.io/badge/VIEW_PROJECT_ON_GITHUB-29213A?style=for-the-badge&logo=github&logoColor=C084FC"/>
+<img src="https://img.shields.io/badge/VIEW_SOURCE-29213A?style=for-the-badge&logo=github&logoColor=C084FC"/>
 </a>
+
 </details>
 
 <br/>
 
+NODE_02 — IT Helpdesk Infrastructure
+
 <details>
-<summary><b>02 · IT Helpdesk Infrastructure</b> &nbsp; <code>Academic project</code></summary>
+<summary><b>Virtualization · Automation · Monitoring</b></summary>
 
 <br/>
 
-This project brought together several technologies I wanted to explore in practice: virtualization, automation, deployment and monitoring.
+A local virtualized infrastructure hosting a Helpdesk application with automated configuration and centralized monitoring.
 
-The objective was to build a local virtualized infrastructure capable of hosting a Helpdesk application and monitoring its services.
+                  INFRASTRUCTURE
+                         │
+          ┌──────────────┼──────────────┐
+          │              │              │
+        vm-dns         vm-web          vm-db
+          │              │              │
+         DNS         Spring Boot       MySQL
+          │              │              │
+          └──────────────┼──────────────┘
+                         │
+                     vm-monitor
+                         │
+                       ZABBIX
 
-**Infrastructure overview**
+Node
 
-```text
-             LOCAL INFRASTRUCTURE
-                      |
-       +--------------+--------------+
-       |              |              |
-    vm-dns          vm-web          vm-db
-     DNS          HelpDesk App       MySQL
-       |              |              |
-       +--------------+--------------+
-                      |
-                  vm-monitor
-                    ZABBIX
-```
+Role
 
-**Virtual machines**
+vm-dns
 
-| Machine | Responsibility |
-|:---|:---|
-| `vm-dns` | Domain names resolution |
-| `vm-web` | Helpdesk application |
-| `vm-db` | Database |
-| `vm-monitor` | Centralized monitoring |
+DNS resolution
 
-**Technologies used**
+vm-web
 
-- VirtualBox & Vagrant — virtual machine provisioning.
-- Ubuntu Server — operating systems.
-- Ansible — configuration management.
-- GitHub Actions — CI/CD automation.
-- Zabbix — infrastructure monitoring.
-- Spring Boot & MySQL — Helpdesk application.
+Helpdesk application
 
-**A few things I learned along the way:** provisioning machines, configuring services, managing SSH connections, automating deployments and troubleshooting infrastructure issues.
+vm-db
 
-<br/>
+MySQL database
+
+vm-monitor
+
+Centralized monitoring
+
+Infrastructure stack
+
+VirtualBox & Vagrant
+
+Ubuntu Server
+
+Ansible
+
+GitHub Actions
+
+Zabbix
+
+Spring Boot & MySQL
 
 <a href="https://github.com/asya327/It-help-desk-Pi">
-<img src="https://img.shields.io/badge/VIEW_PROJECT_ON_GITHUB-29213A?style=for-the-badge&logo=github&logoColor=C084FC"/>
+<img src="https://img.shields.io/badge/VIEW_SOURCE-29213A?style=for-the-badge&logo=github&logoColor=C084FC"/>
 </a>
 
 </details>
 
-<br/>
-
-<div align="center">
-
-<a href="https://github.com/asya327?tab=repositories">
-<img src="https://img.shields.io/badge/EXPLORE_MORE_PROJECTS-29213A?style=for-the-badge&logo=github&logoColor=C084FC"/>
-</a>
-
-</div>
-
----
-
-## `$ cat certifications.txt`
+05 / CERTIFICATIONS
 
 <div align="center">
 
@@ -210,52 +262,40 @@ The objective was to build a local virtualized infrastructure capable of hosting
 
 </div>
 
-<table>
-<tr>
-<td><code>01</code></td>
-<td>**Cisco CCNA 1**</td>
-<td>Introduction to Networks</td>
-</tr>
-<tr>
-<td><code>02</code></td>
-<td>**Cisco CCNA 2**</td>
-<td>Switching, Routing, and Wireless Essentials</td>
-</tr>
-<tr>
-<td><code>03</code></td>
-<td>**Cisco CCNA 3**</td>
-<td>Enterprise Networking, Security, and Automation</td>
-</tr>
-<tr>
-<td><code>04</code></td>
-<td>**Cisco Cybersecurity Defense Analyst**</td>
-<td>Cybersecurity</td>
-</tr>
-<tr>
-<td><code>05</code></td>
-<td>**AWS Academy Cloud Foundations**</td>
-<td>Cloud Computing</td>
-</tr>
-</table>
+Certification
 
----
+Domain
 
-## `$ tail -f learning.log`
+Cisco CCNA 1
 
-Things I'm currently exploring and would like to get better at:
+Introduction to Networks
 
-```text
-[learning]    Linux system administration
-[exploring]   Network infrastructure & security
-[building]    Ansible automation
-[monitoring]  Zabbix & Wazuh
-[discovering] Cloud & DevOps
-[practicing]  Cybersecurity
-```
+Cisco CCNA 2
 
----
+Switching, Routing and Wireless Essentials
 
-## `$ git status`
+Cisco CCNA 3
+
+Enterprise Networking, Security and Automation
+
+Cisco Cybersecurity Defense Analyst
+
+Cybersecurity
+
+AWS Academy Cloud Foundations
+
+Cloud Computing
+
+06 / CURRENTLY_EXPLORING
+
+[01] Linux system administration
+[02] Network infrastructure & security
+[03] Ansible automation
+[04] Zabbix & Wazuh monitoring
+[05] Cloud & DevOps
+[06] Cybersecurity
+
+07 / GITHUB_ACTIVITY
 
 <div align="center">
 
@@ -269,22 +309,35 @@ Things I'm currently exploring and would like to get better at:
 
 </div>
 
----
+08 / LANGUAGES
 
-## `$ languages --list`
+Language
 
-| Language | Level |
-|:---|:---|
-| Arabic | Native |
-| French | B2 |
-| English | C1 |
-| Spanish | A2 |
+Estimated level
 
----
+Arabic
+
+Native
+
+French
+
+B2
+
+English
+
+C1
+
+Spanish
+
+A2
+
+<sub>Self-assessed levels · CEFR reference</sub>
 
 <div align="center">
 
-### Have a project in mind or just want to connect?
+09 / ESTABLISH_CONNECTION
+
+Have a project in mind or want to connect?
 
 <br/>
 
@@ -296,15 +349,13 @@ Things I'm currently exploring and would like to get better at:
 <img src="https://img.shields.io/badge/FIND_ME_ON_GITHUB-29213A?style=for-the-badge&logo=github&logoColor=D8B4FE"/>
 </a>
 
-</div>
+<br/><br/>
 
----
+<sub>Connection established. More nodes coming soon...</sub>
 
-<div align="center">
+UNKNOWN_NODE_DETECTED
 
-### `one_last_thing...`
-
-<sub>You made it all the way down here. There's something waiting for you.</sub>
+<sub>Some connections are worth discovering.</sub>
 
 <br/><br/>
 
@@ -325,3 +376,4 @@ Things I'm currently exploring and would like to get better at:
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:050711,50:29213A,100:050711&height=12&section=footer" width="100%"/>
 
 </div>
+```
